@@ -18,9 +18,6 @@
 
 \paper {
   #(set-paper-size "a4landscape")
-  page-breaking = #(if (eq? (ly:get-option 'backend) 'svg)
-                      ly:one-page-breaking
-                      ly:optimal-breaking)
   left-margin = 10\mm
   right-margin = 10\mm
   top-margin = 8\mm

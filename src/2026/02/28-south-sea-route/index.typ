@@ -1,4 +1,4 @@
-#import "/page.typ": conf
+#import "/page.typ": conf, lily-score
 #import "meta.typ": desc, title
 #show: conf.with(title: title, desc: desc)
 #set text(lang: "zh")
@@ -9,7 +9,7 @@
 
 音源参见@note_p__2021.
 
-#figure(link("./南洋航路.ly", image("南洋航路.ly.svg")))
+#lily-score("南洋航路.ly", p => path(p), alt: title)
 
 3 月 1 日晚上, 又从他们那里学到了不少的乐理知识. 浓缩精简的版本如下:
 

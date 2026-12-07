@@ -120,6 +120,16 @@
     decoding: "async",
   )
 }
+#let lily-score(source, resolve, alt: "") = context {
+  let pages = read(resolve(source + ".pages")).trim().split("\n")
+  for svg in pages {
+    if target() == "html" {
+      figure(link(source, html.img(src: svg, alt: alt, loading: "lazy", decoding: "async")))
+    } else {
+      figure(panfig(resolve(svg), width: 100%, fit: "contain"))
+    }
+  }
+}
 #let giscus = (
   repo: "adamanteye/blog",
   repo-id: "R_kgDONil4tA",
