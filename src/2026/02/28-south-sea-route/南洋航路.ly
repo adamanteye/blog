@@ -60,4 +60,5 @@ left = \fixed c {
   \layout {
     indent = 0\mm
   }
+  \midi { \tempo 4 = 100 }
 }
