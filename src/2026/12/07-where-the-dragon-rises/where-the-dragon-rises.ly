@@ -21,25 +21,6 @@
 scoreMeter = { \numericTimeSignature \time 4/4 }
 scoreKey = { \key d \minor }
 
-% Wood sticks and timpani occupy different keys in the orchestral drum kit.
-drumPitchNames.marchsticks = #'marchsticks
-drumPitchNames.marchtimpani = #'marchtimpani
-midiDrumPitches.marchsticks = g,,
-midiDrumPitches.marchtimpani = d
-
-#(define ceremonialPercussionStyle
-   (alist->hash-table
-    '((acousticbassdrum () #f -3)
-      (bassdrum () #f -3)
-      (sidestick cross #f 1)
-      (acousticsnare () #f 1)
-      (electricsnare () #f 1)
-      (marchsticks cross #f 3)
-      (marchtimpani () #f -1)
-      (tambourine triangle #f 4)
-      (splashcymbal cross #f 5)
-      (crashcymbalb xcircle #f 5))))
-
 % The playback voices use positive and negative offsets from velocity 100.
 midiVelocity =
 #(define-event-function (value) (integer?)
@@ -569,112 +550,104 @@ piccolos = \fixed c' {
   <d' d''>8 <d' d''>16 <d' d''>16 <d' d''>16 <d' d''>16 <d' d''>16 <d' d''>16 <d'' d'''>8 r8 r4 |
 }
 
-percussionOne = \drummode {
+snareDrum = \drummode {
   % Measure 1
-  <bassdrum acousticsnare crashcymbalb>16 r16 acousticsnare16 acousticsnare16 r8 acousticsnare16 acousticsnare16 <bassdrum acousticsnare>16 r8. r4 |
-  <bassdrum acousticsnare>16 acousticsnare16 acousticsnare16 r16 r8 acousticsnare16 r16 <bassdrum acousticsnare>16 r8. r4 |
-  <marchsticks bassdrum acousticsnare>16 r8. r8 <bassdrum acousticsnare>16 <bassdrum acousticsnare>16 <bassdrum acousticsnare>16 r8. r4 |
-  <bassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 <bassdrum acousticsnare>16 r16 acousticsnare16 r16 <bassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r8. |
-  <acousticbassdrum acousticsnare crashcymbalb>16 r8. r8 acousticsnare16 acousticsnare16 <acousticbassdrum acousticsnare>16 r8. r4 |
-  <acousticbassdrum acousticsnare>16 acousticsnare16 acousticsnare16 r16 r8 acousticsnare16 r16 <acousticbassdrum acousticsnare>16 r8. r4 |
-  <acousticbassdrum acousticsnare crashcymbalb>16 r8. <acousticsnare crashcymbalb>16 r16 acousticsnare16 r16 <acousticbassdrum acousticsnare crashcymbalb>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r16 acousticsnare16 acousticsnare16 |
-  <acousticbassdrum acousticsnare crashcymbalb>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r16 acousticsnare16 r16 <acousticbassdrum acousticsnare crashcymbalb>16 r8. r4 |
+  sna16-> r16 sna16 sna16 r8 sna16 sna16 sna16-> r8. r4 |
+  sna16-> sna16 sna16 r8. sna16 r16 sna16-> r8. r4 |
+  sna16-> r8. r8 sna16-> sna16-> sna16-> r8. r4 |
+  sna16-> r16 sna16 sna16 sna16-> r16 sna16 r16 sna16-> r16 sna16 sna16 sna16 r8. |
+  sna16-> r8. r8 sna16 sna16 sna16-> r8. r4 |
+  sna16-> sna16 sna16 r8. sna16 r16 sna16-> r8. r4 |
+  sna16-> r8. sna16-> r16 sna16 r16 sna16-> r16 sna16 sna16 sna16 r16 sna16 sna16 |
+  sna16-> r16 sna16 sna16 sna16 r16 sna16 r16 sna16-> r8. r4 |
   % Measure 9
-  <bassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r8. <bassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r8. |
-  <bassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 <bassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 <bassdrum acousticsnare crashcymbalb>16 r8. r4 |
-  marchtimpani16 r8. r2. |
+  sna16-> r16 sna16 sna16 sna16 r8. sna16-> r16 sna16 sna16 sna16 r8. |
+  sna16-> r16 sna16 sna16 sna16-> r16 sna16 sna16 sna16-> r8. r4 |
+  sna16-> r8. r2. |
   R1 |
-  r2 bassdrum16 r8. r4 |
-  bassdrum16 r8. r4 bassdrum16 r8. r4 |
-  bassdrum16 r8. r4 <bassdrum sidestick>16 r8. r4 |
-  <bassdrum sidestick>16 r8. r4 <bassdrum sidestick>16 r8. r4 |
+  r2 sna16-> r8. r4 |
+  sna16-> r8. r4 sna16-> r8. r4 |
+  sna16-> r8. r4 sna16-> r8. r4 |
+  sna16-> r8. r4 sna16-> r8. r4 |
   % Measure 17
-  <bassdrum sidestick>16 r8. r4 bassdrum16 r8. acousticsnare16 r8. |
-  bassdrum16 r8. acousticsnare16 r8. bassdrum16 r8. acousticsnare16 r8. |
-  bassdrum16 r8. acousticsnare16 r8. <bassdrum sidestick>16 r8. <sidestick acousticsnare>16 r8. |
-  <bassdrum sidestick>16 r8. <sidestick acousticsnare>16 r8. <bassdrum sidestick>16 r8. r4 |
-  r32 <bassdrum sidestick>16 r8 r32 <sidestick acousticsnare>16 r8. <bassdrum sidestick>16 r8. <sidestick acousticsnare>16 r8. |
-  <bassdrum sidestick acousticsnare>16 r8. <sidestick acousticsnare>16 r8. <bassdrum sidestick acousticsnare>16 r8. <sidestick acousticsnare>16 acousticsnare16 acousticsnare16 acousticsnare16 |
-  <bassdrum sidestick acousticsnare>16 r8. <sidestick acousticsnare>16 r8. <bassdrum sidestick acousticsnare>16 r8. <sidestick acousticsnare>16 r16 sidestick16 r16 |
-  <acousticbassdrum sidestick acousticsnare>16 r16 sidestick16 r16 <sidestick acousticsnare>16 acousticsnare16 <sidestick acousticsnare>16 acousticsnare16 <acousticbassdrum sidestick acousticsnare>16 r16 sidestick16 r16 <sidestick acousticsnare>16 r16 sidestick16 r16 |
+  sna16-> r8. r4 sna16-> r8. sna16 r8. |
+  sna16-> r8. sna16 r8. sna16-> r8. sna16 r8. |
+  sna16-> r8. sna16 r8. sna16-> r8. sna16 r8. |
+  sna16-> r8. sna16 r8. sna16-> r8. r4 |
+  r32 sna16-> r8 r32 sna16 r8. sna16-> r8. sna16 r8. |
+  sna16-> r8. sna16 r8. sna16-> r8. sna16 sna16 sna16 sna16 |
+  sna16-> r8. sna16 r8. sna16-> r8. sna16 r16 sna16 r16 |
+  sna16-> r16 sna16 r16 sna16 sna16 sna16 sna16 sna16-> r16 sna16 r16 sna16 r16 sna16 r16 |
   % Measure 25
-  <acousticbassdrum sidestick acousticsnare>16 r16 sidestick16 r16 <sidestick acousticsnare>16 r16 sidestick16 r16 <acousticbassdrum sidestick acousticsnare>16 r16 <sidestick acousticsnare>16 acousticsnare32 acousticsnare32 <sidestick acousticsnare>16 r8. |
-  <bassdrum acousticsnare electricsnare>16 r8. <bassdrum acousticsnare electricsnare>16 r8. <bassdrum acousticsnare electricsnare>16 r8. <bassdrum acousticsnare electricsnare>16 r8. |
-  <bassdrum acousticsnare electricsnare>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r16 acousticsnare16 acousticsnare16 <bassdrum acousticsnare electricsnare>16 r8. <acousticsnare electricsnare>16 r8. |
-  <acousticbassdrum acousticsnare>16 r8. acousticsnare16 r8. <acousticbassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r16 acousticsnare16 acousticsnare16 |
-  <acousticbassdrum acousticsnare>16 r16 sidestick16 r16 <sidestick acousticsnare>16 r16 sidestick16 r16 <acousticbassdrum sidestick acousticsnare>16 r16 sidestick16 r16 <sidestick acousticsnare>16 r16 sidestick16 r16 |
-  <bassdrum acousticsnare>16 r8. <bassdrum acousticsnare>16 r8. <bassdrum acousticsnare>16 r8 acousticsnare16 <bassdrum acousticsnare>16 r16 acousticsnare32 acousticsnare32 acousticsnare32 acousticsnare32 |
-  <bassdrum acousticsnare crashcymbalb>16 r8. r8 acousticsnare16 acousticsnare16 <bassdrum acousticsnare>16 r8. r4 |
-  <bassdrum acousticsnare>16 acousticsnare16 acousticsnare16 r16 r8 acousticsnare16 r16 <marchsticks sidestick acousticsnare electricsnare marchtimpani>16 r16 marchsticks16 r16 marchsticks16 r16 marchsticks16 r16 |
+  sna16-> r16 sna16 r16 sna16 r16 sna16 r16 sna16-> r16 sna16 sna32 sna32 sna16 r8. |
+  sna16-> r8. sna16-> r8. sna16-> r8. sna16-> r8. |
+  sna16-> r16 sna16 sna16 sna16 r16 sna16 sna16 sna16-> r8. sna16 r8. |
+  sna16-> r8. sna16 r8. sna16-> r16 sna16 sna16 sna16 r16 sna16 sna16 |
+  sna16-> r16 sna16 r16 sna16 r16 sna16 r16 sna16-> r16 sna16 r16 sna16 r16 sna16 r16 |
+  sna16-> r8. sna16-> r8. sna16-> r8 sna16 sna16-> r16 sna32 sna32 sna32 sna32 |
+  sna16-> r8. r8 sna16 sna16 sna16-> r8. r4 |
+  sna16-> sna16 sna16 r8. sna16 r16 sna16-> r16 sna16 r16 sna16 r16 sna16 r16 |
   % Measure 33
-  <marchsticks acousticbassdrum sidestick acousticsnare electricsnare crashcymbalb>16 r16 marchsticks16 r16 marchsticks16 r16 <marchsticks acousticsnare>16 acousticsnare16 <marchsticks acousticbassdrum sidestick acousticsnare electricsnare crashcymbalb>16 r16 marchsticks16 r16 marchsticks16 r16 marchsticks16 r16 |
-  <marchsticks acousticbassdrum acousticsnare electricsnare crashcymbalb>16 r16 <marchsticks acousticsnare>16 acousticsnare16 acousticsnare16 r16 acousticsnare16 r16 <bassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r8. |
-  <bassdrum acousticsnare crashcymbalb>16 r8. r8 acousticsnare16 acousticsnare16 <bassdrum acousticsnare>16 r8. r4 |
-  <bassdrum acousticsnare>16 acousticsnare16 <bassdrum acousticsnare>16 r16 r8 acousticsnare16 r16 <bassdrum acousticsnare crashcymbalb>16 r8. r4 |
-  <bassdrum acousticsnare crashcymbalb>16 r8. <acousticsnare crashcymbalb>16 r8. <bassdrum acousticsnare crashcymbalb>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r16 acousticsnare16 acousticsnare16 |
-  <bassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 r8 acousticsnare16 r16 <bassdrum acousticsnare crashcymbalb>16 r8. r4 |
-  <bassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r8. <bassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r8. |
-  <bassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 <bassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 <bassdrum acousticsnare>32 <bassdrum acousticsnare crashcymbalb>16 r8 r32 r4 |
+  sna16-> r16 sna16 r16 sna16 r16 sna16 sna16 sna16-> r16 sna16 r16 sna16 r16 sna16 r16 |
+  sna16-> r16 sna16 sna16 sna16 r16 sna16 r16 sna16-> r16 sna16 sna16 sna16 r8. |
+  sna16-> r8. r8 sna16 sna16 sna16-> r8. r4 |
+  sna16-> sna16 sna16-> r8. sna16 r16 sna16-> r8. r4 |
+  sna16-> r8. sna16-> r8. sna16-> r16 sna16 sna16 sna16 r16 sna16 sna16 |
+  sna16-> r16 sna16 sna16 r8 sna16 r16 sna16-> r8. r4 |
+  sna16-> r16 sna16 sna16 sna16 r8. sna16-> r16 sna16 sna16 sna16 r8. |
+  sna16-> r16 sna16 sna16 sna16-> r16 sna16 sna16 sna32-> sna16-> r8 r32 r4 |
   % Measure 41
-  <bassdrum acousticsnare crashcymbalb>16 r8. r2. |
+  sna16-> r8. r2. |
   R1 |
-  <bassdrum crashcymbalb>16 r16 marchsticks16 r16 marchsticks16 r16 marchsticks16 r16 marchsticks16 r16 <marchsticks acousticsnare>16 r16 marchsticks16 r16 <marchsticks acousticsnare>16 r16 |
-  <marchsticks bassdrum>16 r16 <marchsticks acousticsnare>16 r16 marchsticks16 r16 marchsticks16 r16 <marchsticks acousticsnare>16 r16 <marchsticks acousticsnare>16 r16 r8 acousticsnare16 r16 |
-  <bassdrum acousticsnare crashcymbalb>16 r8. sidestick16 r16 sidestick16 r16 sidestick16 r8. sidestick16 r16 acousticsnare16 r16 |
-  <bassdrum sidestick acousticsnare>16 r16 acousticsnare16 r16 sidestick16 r8. <sidestick acousticsnare>16 r16 acousticsnare16 r16 sidestick16 acousticsnare16 acousticsnare16 r16 |
-  bassdrum16 r16 <acousticsnare crashcymbalb>16 r16 r4 acousticsnare16 r16 <acousticsnare crashcymbalb>16 r16 r4 |
-  <bassdrum acousticsnare>16 r8. r8 acousticsnare16 r16 acousticsnare16 r8. r4 |
+  sna16-> r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 |
+  sna16-> r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r8. sna16 r16 |
+  sna16-> r8. sna16 r16 sna16 r16 sna16 r8. sna16 r16 sna16 r16 |
+  sna16-> r16 sna16 r16 sna16 r8. sna16 r16 sna16 r16 sna16 sna16 sna16 r16 |
+  sna16-> r16 sna16-> r16 r4 sna16 r16 sna16-> r16 r4 |
+  sna16-> r8. r8 sna16 r16 sna16 r8. r4 |
   % Measure 49
-  <bassdrum sidestick acousticsnare>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 acousticsnare16 acousticsnare16 r16 acousticsnare16 r16 acousticsnare16 r16 acousticsnare16 r8. |
-  acousticsnare16 r16 acousticsnare16 acousticsnare16 acousticsnare16 acousticsnare16 acousticsnare16 r16 r4 acousticsnare16 r8. |
-  acousticsnare16 r16 acousticsnare16 acousticsnare16 acousticsnare16 acousticsnare16 acousticsnare16 r16 r8 acousticsnare16 r16 acousticsnare16 r8. |
-  acousticsnare16 r16 acousticsnare16 acousticsnare16 acousticsnare16 acousticsnare16 acousticsnare16 r16 r8 acousticsnare16 acousticsnare16 acousticsnare16 r8. |
-  <bassdrum acousticsnare>16 r8. r8 acousticsnare16 r16 r8 acousticsnare16 r16 acousticsnare16 r8. |
-  acousticsnare16 r16 acousticsnare16 r16 r8 acousticsnare16 r16 acousticsnare16 r8. acousticsnare16 r8. |
-  acousticsnare16 r8. r8 acousticsnare16 r16 r8 acousticsnare16 r16 acousticsnare16 r8. |
-  <bassdrum acousticsnare crashcymbalb>16 r16 acousticsnare16 r16 r4 acousticsnare16 r16 acousticsnare16 r16 acousticsnare16 r16 acousticsnare16 r16 |
+  sna16-> r16 sna16 sna16 sna16 sna16 sna16 r16 sna16 r16 sna16 r16 sna16 r8. |
+  sna16 r16 sna16 sna16 sna16 sna16 sna16 r16 r4 sna16 r8. |
+  sna16 r16 sna16 sna16 sna16 sna16 sna16 r8. sna16 r16 sna16 r8. |
+  sna16 r16 sna16 sna16 sna16 sna16 sna16 r8. sna16 sna16 sna16 r8. |
+  sna16-> r8. r8 sna16 r8. sna16 r16 sna16 r8. |
+  sna16 r16 sna16 r8. sna16 r16 sna16 r8. sna16 r8. |
+  sna16 r8. r8 sna16 r8. sna16 r16 sna16 r8. |
+  sna16-> r16 sna16 r16 r4 sna16 r16 sna16 r16 sna16 r16 sna16 r16 |
   % Measure 57
-  <bassdrum acousticsnare>16 r8. r8. sidestick16 bassdrum16 r8. sidestick16 r8. |
-  <bassdrum sidestick>16 r8. r8 sidestick16 sidestick16 <bassdrum sidestick>16 r8. r4 |
-  <bassdrum sidestick>16 r8. r4 bassdrum16 r8. r4 |
-  bassdrum16 r8. r4 bassdrum16 r8. r4 |
-  bassdrum16 r8. r4 bassdrum16 r8. r4 |
-  bassdrum16 r8. r4 bassdrum16 r8. r4 |
-  bassdrum16 r8. r4 r32 bassdrum16 r8 r32 r4 |
-  bassdrum16 r8. r4 bassdrum16 r8. r4 |
+  sna16-> r4. sna16 sna16-> r8. sna16 r8. |
+  sna16-> r8. r8 sna16 sna16 sna16-> r8. r4 |
+  sna16-> r8. r4 sna16-> r8. r4 |
+  sna16-> r8. r4 sna16-> r8. r4 |
+  sna16-> r8. r4 sna16-> r8. r4 |
+  sna16-> r8. r4 sna16-> r8. r4 |
+  sna16-> r8. r4 r32 sna16-> r8 r32 r4 |
+  sna16-> r8. r4 sna16-> r8. r4 |
   % Measure 65
-  bassdrum16 r8. r4 bassdrum16 r8. r8. r32 bassdrum32~ |
-  bassdrum32 r8. r32 r4 bassdrum16 r8. r4 |
-  <marchsticks bassdrum acousticsnare>16 r8. <marchsticks acousticsnare>16 r8. <marchsticks bassdrum acousticsnare>16 r8. <marchsticks acousticsnare>16 r8. |
-  <acousticbassdrum acousticsnare tambourine>16 r8. <acousticsnare tambourine>16 r8. <acousticbassdrum acousticsnare tambourine>16 r8. <acousticsnare tambourine>16 acousticsnare16 acousticsnare16 acousticsnare16 |
-  <acousticbassdrum acousticsnare tambourine>16 r8. <acousticsnare tambourine>16 r8. <acousticbassdrum acousticsnare tambourine>16 r8. <acousticsnare tambourine>16 r8. |
-  <bassdrum acousticsnare electricsnare>16 r8. <acousticsnare electricsnare>16 <acousticsnare electricsnare>16 <acousticsnare electricsnare>16 <acousticsnare electricsnare>16 <bassdrum acousticsnare electricsnare>16 r8. <acousticsnare electricsnare>16 r8. |
-  <bassdrum acousticsnare electricsnare>16 r8. <acousticsnare electricsnare>16 r8. <bassdrum acousticsnare electricsnare>16 r16 <acousticsnare electricsnare>16 <acousticsnare electricsnare>16 <acousticsnare electricsnare>16 r16 <acousticsnare electricsnare>16 <acousticsnare electricsnare>16 |
-  <bassdrum acousticsnare electricsnare>16 r8. <acousticsnare electricsnare>16 r8. <acousticbassdrum acousticsnare electricsnare>16 r8. <acousticsnare electricsnare>16 r8. |
+  sna16-> r8. r4 sna16-> r8. r8. r32 sna32->~ |
+  sna32 r8. r32 r4 sna16-> r8. r4 |
+  sna16-> r8. sna16 r8. sna16-> r8. sna16 r8. |
+  sna16-> r8. sna16 r8. sna16-> r8. sna16 sna16 sna16 sna16 |
+  sna16-> r8. sna16 r8. sna16-> r8. sna16 r8. |
+  sna16-> r8. sna16 sna16 sna16 sna16 sna16-> r8. sna16 r8. |
+  sna16-> r8. sna16 r8. sna16-> r16 sna16 sna16 sna16 r16 sna16 sna16 |
+  sna16-> r8. sna16 r8. sna16-> r8. sna16 r8. |
   % Measure 73
-  <acousticbassdrum acousticsnare electricsnare>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r16 acousticsnare16 acousticsnare16 <acousticbassdrum acousticsnare electricsnare>16 r8. <acousticsnare electricsnare>16 r8. |
-  <acousticbassdrum acousticsnare electricsnare>16 r8. acousticsnare16 r8. <acousticbassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r16 acousticsnare16 acousticsnare16 |
-  <acousticbassdrum acousticsnare>16 r8. acousticsnare16 r8. <acousticbassdrum acousticsnare>16 r8. acousticsnare16 r8. |
-  <acousticbassdrum acousticsnare>16 r8. acousticsnare16 r8. acousticsnare16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r16 acousticsnare32 acousticsnare32 acousticsnare32 acousticsnare32 |
-  <acousticbassdrum splashcymbal crashcymbalb>16 acousticsnare32 acousticsnare16 r16. r8 acousticsnare16 acousticsnare16 <acousticbassdrum acousticsnare splashcymbal>16 r8. r4 |
-  <acousticbassdrum acousticsnare>16 acousticsnare16 acousticsnare16 r16 r8 acousticsnare16 r16 <bassdrum acousticsnare electricsnare>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r16 electricsnare16 <acousticsnare electricsnare>32 <acousticsnare electricsnare>32 |
-  <bassdrum acousticsnare electricsnare>16 r8. r8 electricsnare16 electricsnare16 <bassdrum electricsnare>16 r8. r4 |
-  <bassdrum electricsnare>16 r16 electricsnare16 electricsnare16 <bassdrum electricsnare crashcymbalb>16 r8. r8 acousticsnare16 acousticsnare16 <acousticsnare splashcymbal crashcymbalb>16 r8. |
+  sna16-> r16 sna16 sna16 sna16 r16 sna16 sna16 sna16-> r8. sna16 r8. |
+  sna16-> r8. sna16 r8. sna16-> r16 sna16 sna16 sna16 r16 sna16 sna16 |
+  sna16-> r8. sna16 r8. sna16-> r8. sna16 r8. |
+  sna16-> r8. sna16 r8. sna16 r16 sna16 sna16 sna16 r16 sna32 sna32 sna32 sna32 |
+  sna32-> sna32 sna32 sna16 r16. r8 sna16 sna16 sna16-> r8. r4 |
+  sna16-> sna16 sna16 r8. sna16 r16 sna16-> r16 sna16 sna16 sna16 r16 sna32 sna32 sna32 sna32 |
+  sna16-> r8. r8 sna16 sna16 sna16-> r8. r4 |
+  sna16-> r16 sna16 sna16 sna16-> r8. r8 sna16 sna16 sna16-> r8. |
   % Measure 81
-  <bassdrum acousticsnare splashcymbal crashcymbalb>16 r8. r8 acousticsnare16 acousticsnare16 <bassdrum acousticsnare>16 r8. r4 |
-  <bassdrum acousticsnare>16 acousticsnare16 acousticsnare16 r16 r8 acousticsnare16 r16 <bassdrum acousticsnare>16 r8. r4 |
-  <bassdrum acousticsnare electricsnare>16 r8. <acousticsnare electricsnare>16 r8. <bassdrum acousticsnare electricsnare>16 r16 <acousticsnare electricsnare>16 <acousticsnare electricsnare>16 <acousticsnare electricsnare>16 r16 <acousticsnare electricsnare>16 <acousticsnare electricsnare>16 |
-  <bassdrum acousticsnare electricsnare>16 r16 <acousticsnare electricsnare>16 r16 r8 <acousticsnare electricsnare>16 r16 <bassdrum acousticsnare electricsnare>16 r8. r4 |
-  <marchsticks bassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r8. <marchsticks bassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 acousticsnare16 r8. |
-  <marchsticks bassdrum>16 r16 acousticsnare16 acousticsnare16 <bassdrum acousticsnare>16 r16 acousticsnare16 acousticsnare16 <marchsticks bassdrum acousticsnare>16 r8. r4 |
-}
-
-percussionTwo = \drummode {
-  % Measure 1
-  s1*76 |
-  acousticsnare32 acousticsnare32 s8. s2. |
-  s2. s8 acousticsnare32 acousticsnare32 s16 |
-  s1*8 |
+  sna16-> r8. r8 sna16 sna16 sna16-> r8. r4 |
+  sna16-> sna16 sna16 r8. sna16 r16 sna16-> r8. r4 |
+  sna16-> r8. sna16 r8. sna16-> r16 sna16 sna16 sna16 r16 sna16 sna16 |
+  sna16-> r16 sna16 r8. sna16 r16 sna16-> r8. r4 |
+  sna16-> r16 sna16 sna16 sna16 r8. sna16-> r16 sna16 sna16 sna16 r8. |
+  sna16-> r16 sna16 sna16 sna16-> r16 sna16 sna16 sna16-> r8. r4 |
 }
 
 % Playback of the ceremonial arrangement.
@@ -1339,197 +1312,199 @@ piccolosPlayback = \fixed c' {
   s1*1/192 <d' d''>1*37/640-\midiVelocity 65 s1*1/192 <d'' d'''>1*37/320-\midiVelocity 72
 }
 
-percussionPlayback = \drummode {
-  s1*881/1920 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128 s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*349/1920 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128
-  s1*313/640 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*239/960 acousticsnare1*1/128-\midiVelocity 75 s1*227/1920 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128
-  s1*923/1920 <marchsticks-\midiVelocity 56 bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*89/240 <bassdrum-\midiVelocity 85 acousticsnare-\midiVelocity 75>1*1/128 s1*53/960 <bassdrum-\midiVelocity 85 acousticsnare-\midiVelocity 75>1*1/128
-  s1*53/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128
-  s1*191/384 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*49/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*107/1920 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*73/640 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128
-  s1*19/160 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*61/960 acousticsnare1*1/128-\midiVelocity 81
-  s1*223/960 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128 s1*89/240 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81>1*1/128
-  s1*313/640 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81>1*1/128 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*77/320 acousticsnare1*1/128-\midiVelocity 75 s1*227/1920 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81>1*1/128
-  s1*923/1920 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128 s1*239/960 <acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128 s1*227/1920 acousticsnare1*1/128-\midiVelocity 75
-  s1*227/1920 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128
-  s1*19/160 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 81
-  s1*19/160 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128
-  s1*73/640 acousticsnare1*1/128-\midiVelocity 75 s1*49/960 acousticsnare1*1/128-\midiVelocity 75 s1*107/1920 acousticsnare1*1/128-\midiVelocity 81
-  s1*73/640 acousticsnare1*1/128-\midiVelocity 75 s1*73/640 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128
-  s1*321/640 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*107/1920 acousticsnare1*1/128-\midiVelocity 75
-  s1*49/960 acousticsnare1*1/128-\midiVelocity 81 s1*469/1920 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128
-  s1*11/96 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 81
-  s1*77/320 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*107/1920 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*73/640 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128
-  s1*931/1920 marchtimpani1*1/128-\midiVelocity 75
-  s1*1603/640 bassdrum1*1/128-\midiVelocity 91
-  s1*473/960 bassdrum1*1/128-\midiVelocity 91 s1*191/384 bassdrum1*1/128-\midiVelocity 91
-  s1*473/960 bassdrum1*1/128-\midiVelocity 91 s1*461/960 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 46>1*1/128
-  s1*191/384 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 46>1*1/128 s1*191/384 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 46>1*1/128
-  s1*473/960 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 46>1*1/128 s1*931/1920 bassdrum1*1/128-\midiVelocity 91
-  s1*461/1920 acousticsnare1*1/128-\midiVelocity 81 s1*77/320 bassdrum1*1/128-\midiVelocity 91 s1*47/192 acousticsnare1*1/128-\midiVelocity 81
-  s1*47/192 bassdrum1*1/128-\midiVelocity 91
-  s1*461/1920 acousticsnare1*1/128-\midiVelocity 81 s1*47/192 bassdrum1*1/128-\midiVelocity 91 s1*47/192 acousticsnare1*1/128-\midiVelocity 81
-  s1*47/192 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 46>1*1/128
-  s1*47/192 <sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128 s1*469/1920 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 46>1*1/128 s1*77/320 <sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128
-  s1*47/192 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 46>1*1/128
-  s1*159/320 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 46>1*1/128 s1*227/960 <sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128 s1*77/320 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 46>1*1/128
-  s1*437/1920 <sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128 s1*47/192 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128 s1*77/320 <sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128
-  s1*77/320 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128
-  s1*461/1920 <sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*107/1920 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128 s1*47/192 <sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128
-  s1*77/320 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128
-  s1*469/1920 <sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128 s1*19/160 sidestick1*1/128-\midiVelocity 46 s1*227/1920 <acousticbassdrum-\midiVelocity 89 sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128
-  s1*19/160 sidestick1*1/128-\midiVelocity 46 s1*227/1920 <sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 <sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 75>1*1/128 s1*107/1920 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 <acousticbassdrum-\midiVelocity 89 sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128
-  s1*73/640 sidestick1*1/128-\midiVelocity 46 s1*227/1920 <sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128 s1*11/96 sidestick1*1/128-\midiVelocity 46
-  s1*227/1920 <acousticbassdrum-\midiVelocity 89 sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128 s1*11/96 sidestick1*1/128-\midiVelocity 46 s1*227/1920 <sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128
-  s1*227/1920 sidestick1*1/128-\midiVelocity 46 s1*11/96 <acousticbassdrum-\midiVelocity 89 sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128
-  s1*227/1920 <sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 75>1*1/128 s1*11/320 acousticsnare1*1/128-\midiVelocity 75 s1*11/320 acousticsnare1*1/128-\midiVelocity 75
-  s1*13/384 <sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128 s1*227/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128 s1*47/192 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128
-  s1*47/192 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128
-  s1*461/1920 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128 s1*77/320 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128 s1*19/160 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 81 s1*227/1920 acousticsnare1*1/128-\midiVelocity 75
-  s1*107/1920 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128
-  s1*461/1920 <acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128 s1*223/960 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81>1*1/128 s1*239/960 acousticsnare1*1/128-\midiVelocity 81
-  s1*47/192 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81>1*1/128
-  s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 81
-  s1*19/160 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81>1*1/128
-  s1*19/160 sidestick1*1/128-\midiVelocity 46 s1*73/640 <sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128 s1*227/1920 sidestick1*1/128-\midiVelocity 46
-  s1*11/96 <acousticbassdrum-\midiVelocity 89 sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128
-  s1*227/1920 sidestick1*1/128-\midiVelocity 46 s1*73/640 <sidestick-\midiVelocity 46 acousticsnare-\midiVelocity 81>1*1/128 s1*11/96 sidestick1*1/128-\midiVelocity 46
-  s1*251/1920 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*227/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*77/320 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128
-  s1*17/96 acousticsnare1*1/128-\midiVelocity 75 s1*49/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*19/160 acousticsnare1*1/128-\midiVelocity 75
-  s1*41/1920 acousticsnare1*1/128-\midiVelocity 75 s1*7/320 acousticsnare1*1/128-\midiVelocity 75 s1*5/192 acousticsnare1*1/128-\midiVelocity 75
-  s1*41/1920 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128 s1*29/80 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*49/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128
-  s1*947/1920 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*41/640 acousticsnare1*1/128-\midiVelocity 75
-  s1*469/1920 acousticsnare1*1/128-\midiVelocity 75 s1*19/160 <marchsticks-\midiVelocity 56 sidestick-\midiVelocity 55 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84 marchtimpani-\midiVelocity 75>1*1/128
-  s1*227/1920 marchsticks1*1/128-\midiVelocity 52 s1*19/160 marchsticks1*1/128-\midiVelocity 52 s1*73/640 marchsticks1*1/128-\midiVelocity 52
-  s1*227/1920 <marchsticks-\midiVelocity 52 acousticbassdrum-\midiVelocity 89 sidestick-\midiVelocity 52 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84 crashcymbalb-\midiVelocity 80>1*1/128 s1*11/96 marchsticks1*1/128-\midiVelocity 52 s1*73/640 marchsticks1*1/128-\midiVelocity 52
-  s1*227/1920 <marchsticks-\midiVelocity 52 acousticsnare-\midiVelocity 75>1*1/128 s1*49/960 acousticsnare1*1/128-\midiVelocity 75 s1*107/1920 <marchsticks-\midiVelocity 52 acousticbassdrum-\midiVelocity 89 sidestick-\midiVelocity 52 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84 crashcymbalb-\midiVelocity 80>1*1/128
-  s1*227/1920 marchsticks1*1/128-\midiVelocity 52 s1*227/1920 marchsticks1*1/128-\midiVelocity 52 s1*19/160 marchsticks1*1/128-\midiVelocity 52
-  s1*227/1920 <marchsticks-\midiVelocity 52 acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84 crashcymbalb-\midiVelocity 80>1*1/128 s1*11/96 <marchsticks-\midiVelocity 52 acousticsnare-\midiVelocity 75>1*1/128 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*49/960 acousticsnare1*1/128-\midiVelocity 81 s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*19/160 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128
-  s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 81
-  s1*227/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128 s1*11/30 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*33/640 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128
-  s1*481/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*107/1920 <bassdrum-\midiVelocity 85 acousticsnare-\midiVelocity 75>1*1/128
-  s1*461/1920 acousticsnare1*1/128-\midiVelocity 75 s1*19/160 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128
-  s1*473/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128 s1*47/192 <acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128 s1*77/320 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128
-  s1*73/640 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*107/1920 acousticsnare1*1/128-\midiVelocity 81
-  s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*49/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128
-  s1*19/160 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*17/96 acousticsnare1*1/128-\midiVelocity 75
-  s1*11/96 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128
-  s1*159/320 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*19/160 acousticsnare1*1/128-\midiVelocity 75 s1*49/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 acousticsnare1*1/128-\midiVelocity 81 s1*77/320 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128
-  s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*49/960 acousticsnare1*1/128-\midiVelocity 81
-  s1*47/192 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*11/96 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*49/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*107/1920 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*5/384 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128
-  s1*457/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128
-  s1*1269/640 <bassdrum-\midiVelocity 91 crashcymbalb-\midiVelocity 80>1*1/128 s1*19/160 marchsticks1*1/128-\midiVelocity 52 s1*227/1920 marchsticks1*1/128-\midiVelocity 52
-  s1*73/640 marchsticks1*1/128-\midiVelocity 52 s1*19/160 marchsticks1*1/128-\midiVelocity 52
-  s1*227/1920 <marchsticks-\midiVelocity 52 acousticsnare-\midiVelocity 75>1*1/128 s1*73/640 marchsticks1*1/128-\midiVelocity 52 s1*19/160 <marchsticks-\midiVelocity 52 acousticsnare-\midiVelocity 75>1*1/128
-  s1*73/640 <marchsticks-\midiVelocity 52 bassdrum-\midiVelocity 91>1*1/128 s1*227/1920 <marchsticks-\midiVelocity 52 acousticsnare-\midiVelocity 75>1*1/128 s1*19/160 marchsticks1*1/128-\midiVelocity 52
-  s1*227/1920 marchsticks1*1/128-\midiVelocity 52 s1*19/160 <marchsticks-\midiVelocity 52 acousticsnare-\midiVelocity 81>1*1/128
-  s1*227/1920 <marchsticks-\midiVelocity 52 acousticsnare-\midiVelocity 75>1*1/128 s1*47/192 acousticsnare1*1/128-\midiVelocity 75 s1*227/1920 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128
-  s1*239/960 sidestick1*1/128-\midiVelocity 53 s1*19/160 sidestick1*1/128-\midiVelocity 53 s1*227/1920 sidestick1*1/128-\midiVelocity 53
-  s1*413/1920 sidestick1*1/128-\midiVelocity 53 s1*59/480 acousticsnare1*1/128-\midiVelocity 75 s1*47/384 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 53 acousticsnare-\midiVelocity 81>1*1/128
-  s1*19/160 acousticsnare1*1/128-\midiVelocity 75 s1*47/384 sidestick1*1/128-\midiVelocity 53 s1*47/192 <sidestick-\midiVelocity 53 acousticsnare-\midiVelocity 81>1*1/128
-  s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*19/160 sidestick1*1/128-\midiVelocity 53 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*19/320 acousticsnare1*1/128-\midiVelocity 75 s1*73/640 bassdrum1*1/128-\midiVelocity 91 s1*19/160 <acousticsnare-\midiVelocity 75 crashcymbalb-\midiVelocity 74>1*1/128
-  s1*17/48 acousticsnare1*1/128-\midiVelocity 81
-  s1*227/1920 <acousticsnare-\midiVelocity 75 crashcymbalb-\midiVelocity 74>1*1/128 s1*11/30 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*11/30 acousticsnare1*1/128-\midiVelocity 75
-  s1*11/96 acousticsnare1*1/128-\midiVelocity 81
-  s1*473/960 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 53 acousticsnare-\midiVelocity 81>1*1/128 s1*11/96 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 acousticsnare1*1/128-\midiVelocity 81 s1*49/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*11/96 acousticsnare1*1/128-\midiVelocity 81
-  s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*73/640 acousticsnare1*1/128-\midiVelocity 81 s1*77/320 acousticsnare1*1/128-\midiVelocity 81
-  s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*107/1920 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 81
-  s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*89/240 acousticsnare1*1/128-\midiVelocity 81 s1*47/192 acousticsnare1*1/128-\midiVelocity 81 s1*11/96 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 81 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*77/320 acousticsnare1*1/128-\midiVelocity 75 s1*227/1920 acousticsnare1*1/128-\midiVelocity 81 s1*47/192 acousticsnare1*1/128-\midiVelocity 81
-  s1*19/160 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*49/960 acousticsnare1*1/128-\midiVelocity 81
-  s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*77/320 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*49/960 acousticsnare1*1/128-\midiVelocity 81
-  s1*77/320 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*11/30 acousticsnare1*1/128-\midiVelocity 75
-  s1*47/192 acousticsnare1*1/128-\midiVelocity 75 s1*227/1920 acousticsnare1*1/128-\midiVelocity 81 s1*47/192 acousticsnare1*1/128-\midiVelocity 81
-  s1*19/160 acousticsnare1*1/128-\midiVelocity 75 s1*469/1920 acousticsnare1*1/128-\midiVelocity 75 s1*19/160 acousticsnare1*1/128-\midiVelocity 81
-  s1*77/320 acousticsnare1*1/128-\midiVelocity 81 s1*469/1920 acousticsnare1*1/128-\midiVelocity 81 s1*17/48 acousticsnare1*1/128-\midiVelocity 75
-  s1*77/320 acousticsnare1*1/128-\midiVelocity 75 s1*73/640 acousticsnare1*1/128-\midiVelocity 81 s1*47/192 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 crashcymbalb-\midiVelocity 80>1*1/128
-  s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*47/128 acousticsnare1*1/128-\midiVelocity 81
-  s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*227/1920 acousticsnare1*1/128-\midiVelocity 81 s1*19/160 acousticsnare1*1/128-\midiVelocity 75
-  s1*227/1920 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*413/960 sidestick1*1/128-\midiVelocity 46 s1*53/960 bassdrum1*1/128-\midiVelocity 91
-  s1*47/192 sidestick1*1/128-\midiVelocity 46 s1*469/1920 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 46>1*1/128 s1*713/1920 sidestick1*1/128-\midiVelocity 46
-  s1*53/960 sidestick1*1/128-\midiVelocity 46 s1*53/960 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 46>1*1/128
-  s1*191/384 <bassdrum-\midiVelocity 91 sidestick-\midiVelocity 46>1*1/128 s1*469/960 bassdrum1*1/128-\midiVelocity 91
-  s1*473/960 bassdrum1*1/128-\midiVelocity 91 s1*947/1920 bassdrum1*1/128-\midiVelocity 91
-  s1*191/384 bassdrum1*1/128-\midiVelocity 91 s1*159/320 bassdrum1*1/128-\midiVelocity 91
-  s1*449/960 bassdrum1*1/128-\midiVelocity 91 s1*979/1920 bassdrum1*1/128-\midiVelocity 91
-  s1*191/384 bassdrum1*1/128-\midiVelocity 91 s1*97/192 bassdrum1*1/128-\midiVelocity 91
-  s1*89/192 bassdrum1*1/128-\midiVelocity 91 s1*191/384 bassdrum1*1/128-\midiVelocity 91
-  s1*947/1920 bassdrum1*1/128-\midiVelocity 91 s1*159/320 bassdrum1*1/128-\midiVelocity 91
-  s1*147/320 bassdrum1*1/128-\midiVelocity 85 s1*321/640 bassdrum1*1/128-\midiVelocity 91
-  s1*159/320 <marchsticks-\midiVelocity 56 bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*47/192 <marchsticks-\midiVelocity 56 acousticsnare-\midiVelocity 81>1*1/128 s1*47/192 <marchsticks-\midiVelocity 56 bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128
-  s1*47/192 <marchsticks-\midiVelocity 56 acousticsnare-\midiVelocity 81>1*1/128 s1*469/1920 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81 tambourine-\midiVelocity 46>1*1/128 s1*227/960 <acousticsnare-\midiVelocity 81 tambourine-\midiVelocity 46>1*1/128
-  s1*47/192 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81 tambourine-\midiVelocity 46>1*1/128
-  s1*77/320 <acousticsnare-\midiVelocity 81 tambourine-\midiVelocity 46>1*1/128 s1*49/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81 tambourine-\midiVelocity 46>1*1/128 s1*47/192 <acousticsnare-\midiVelocity 81 tambourine-\midiVelocity 46>1*1/128
-  s1*47/192 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81 tambourine-\midiVelocity 46>1*1/128
-  s1*239/960 <acousticsnare-\midiVelocity 81 tambourine-\midiVelocity 46>1*1/128 s1*77/320 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128 s1*151/640 <acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128
-  s1*53/960 <acousticsnare-\midiVelocity 75 electricsnare-\midiVelocity 78>1*1/128 s1*107/1920 <acousticsnare-\midiVelocity 75 electricsnare-\midiVelocity 78>1*1/128 s1*53/960 <acousticsnare-\midiVelocity 75 electricsnare-\midiVelocity 78>1*1/128
-  s1*53/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128
-  s1*77/320 <acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128 s1*461/1920 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128 s1*47/192 <acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128
-  s1*47/192 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128
-  s1*227/1920 <acousticsnare-\midiVelocity 75 electricsnare-\midiVelocity 78>1*1/128 s1*107/1920 <acousticsnare-\midiVelocity 75 electricsnare-\midiVelocity 78>1*1/128 s1*53/960 <acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128
-  s1*227/1920 <acousticsnare-\midiVelocity 75 electricsnare-\midiVelocity 78>1*1/128 s1*53/960 <acousticsnare-\midiVelocity 75 electricsnare-\midiVelocity 78>1*1/128 s1*107/1920 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128
-  s1*89/384 <acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128 s1*47/192 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128
-  s1*47/192 <acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128 s1*47/192 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128 s1*227/1920 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 81 s1*19/160 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128
-  s1*77/320 <acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128 s1*47/192 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128 s1*461/1920 acousticsnare1*1/128-\midiVelocity 81
-  s1*77/320 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81>1*1/128
-  s1*73/640 acousticsnare1*1/128-\midiVelocity 75 s1*107/1920 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 81
-  s1*73/640 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*107/1920 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81>1*1/128
-  s1*469/1920 acousticsnare1*1/128-\midiVelocity 81 s1*47/192 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81>1*1/128
-  s1*77/320 acousticsnare1*1/128-\midiVelocity 81 s1*77/320 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81>1*1/128 s1*461/1920 acousticsnare1*1/128-\midiVelocity 81
-  s1*223/960 acousticsnare1*1/128-\midiVelocity 81
-  s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*107/1920 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 81
-  s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*17/1920 acousticsnare1*1/128-\midiVelocity 75 s1*3/320 acousticsnare1*1/128-\midiVelocity 75
-  s1*17/1920 acousticsnare1*1/128-\midiVelocity 75 s1*17/1920 acousticsnare1*1/128-\midiVelocity 75 s1*3/320 acousticsnare1*1/128-\midiVelocity 75
-  s1*17/1920 acousticsnare1*1/128-\midiVelocity 75 s1*17/1920 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81 splashcymbal-\midiVelocity 71 crashcymbalb-\midiVelocity 80>1*1/128 s1*713/1920 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81 splashcymbal-\midiVelocity 71>1*1/128
-  s1*473/960 <acousticbassdrum-\midiVelocity 89 acousticsnare-\midiVelocity 81>1*1/128 s1*107/1920 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*47/192 acousticsnare1*1/128-\midiVelocity 75 s1*227/1920 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128
-  s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*107/1920 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 81
-  s1*73/640 <acousticsnare-\midiVelocity 75 electricsnare-\midiVelocity 78>1*1/128 s1*3/320 acousticsnare1*1/128-\midiVelocity 75 s1*17/1920 acousticsnare1*1/128-\midiVelocity 75
-  s1*17/1920 electricsnare1*1/128-\midiVelocity 78 s1*17/1920 acousticsnare1*1/128-\midiVelocity 75 s1*3/320 electricsnare1*1/128-\midiVelocity 78
-  s1*17/1920 acousticsnare1*1/128-\midiVelocity 75 s1*13/960 <bassdrum-\midiVelocity 91 electricsnare-\midiVelocity 84>1*1/128 s1*89/240 electricsnare1*1/128-\midiVelocity 78
-  s1*53/960 electricsnare1*1/128-\midiVelocity 78 s1*53/960 <bassdrum-\midiVelocity 91 electricsnare-\midiVelocity 84>1*1/128
-  s1*321/640 <bassdrum-\midiVelocity 91 electricsnare-\midiVelocity 84>1*1/128 s1*73/640 electricsnare1*1/128-\midiVelocity 78 s1*53/960 electricsnare1*1/128-\midiVelocity 78
-  s1*107/1920 <bassdrum-\midiVelocity 91 electricsnare-\midiVelocity 84 crashcymbalb-\midiVelocity 80>1*1/128
-  s1*679/1920 acousticsnare1*1/128-\midiVelocity 75 s1*107/1920 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 <acousticsnare-\midiVelocity 81 splashcymbal-\midiVelocity 71 crashcymbalb-\midiVelocity 80>1*1/128
-  s1*47/192 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 splashcymbal-\midiVelocity 71 crashcymbalb-\midiVelocity 80>1*1/128 s1*89/240 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128
-  s1*947/1920 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*49/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*47/192 acousticsnare1*1/128-\midiVelocity 75 s1*73/640 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128
-  s1*461/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128 s1*239/960 <acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128 s1*227/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128
-  s1*47/384 <acousticsnare-\midiVelocity 75 electricsnare-\midiVelocity 78>1*1/128 s1*107/1920 <acousticsnare-\midiVelocity 75 electricsnare-\midiVelocity 78>1*1/128 s1*53/960 <acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128
-  s1*227/1920 <acousticsnare-\midiVelocity 75 electricsnare-\midiVelocity 78>1*1/128 s1*53/960 <acousticsnare-\midiVelocity 75 electricsnare-\midiVelocity 78>1*1/128 s1*107/1920 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128
-  s1*227/1920 <acousticsnare-\midiVelocity 75 electricsnare-\midiVelocity 78>1*1/128 s1*47/192 <acousticsnare-\midiVelocity 75 electricsnare-\midiVelocity 78>1*1/128 s1*73/640 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81 electricsnare-\midiVelocity 84>1*1/128
-  s1*457/960 <marchsticks-\midiVelocity 56 bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*19/160 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*49/960 acousticsnare1*1/128-\midiVelocity 81 s1*47/192 <marchsticks-\midiVelocity 56 bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128
-  s1*227/1920 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75 s1*107/1920 acousticsnare1*1/128-\midiVelocity 81
-  s1*469/1920 <marchsticks-\midiVelocity 56 bassdrum-\midiVelocity 91>1*1/128 s1*19/160 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 <bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*19/160 acousticsnare1*1/128-\midiVelocity 75 s1*53/960 acousticsnare1*1/128-\midiVelocity 75
-  s1*53/960 <marchsticks-\midiVelocity 56 bassdrum-\midiVelocity 91 acousticsnare-\midiVelocity 81>1*1/128 s1*69/640
+% Keep the original attack times and the strongest velocity of each layered hit.
+snareDrumPlayback = \drummode {
+  s1*881/1920 sna1*1/128-\midiVelocity 91 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*349/1920 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 91 s1*313/640 sna1*1/128-\midiVelocity 91 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*239/960 sna1*1/128-\midiVelocity 75
+  s1*227/1920 sna1*1/128-\midiVelocity 91 s1*923/1920 sna1*1/128-\midiVelocity 91 s1*89/240
+  sna1*1/128-\midiVelocity 85 s1*53/960 sna1*1/128-\midiVelocity 85 s1*53/960 sna1*1/128-\midiVelocity 91
+  s1*191/384 sna1*1/128-\midiVelocity 91 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*49/960
+  sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 91 s1*227/1920
+  sna1*1/128-\midiVelocity 75 s1*73/640 sna1*1/128-\midiVelocity 91 s1*19/160 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*61/960 sna1*1/128-\midiVelocity 81 s1*223/960
+  sna1*1/128-\midiVelocity 89 s1*89/240 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 89 s1*313/640 sna1*1/128-\midiVelocity 89 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*77/320 sna1*1/128-\midiVelocity 75
+  s1*227/1920 sna1*1/128-\midiVelocity 89 s1*923/1920 sna1*1/128-\midiVelocity 89 s1*239/960
+  sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*227/1920
+  sna1*1/128-\midiVelocity 89 s1*19/160 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 81 s1*19/160 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 89 s1*73/640 sna1*1/128-\midiVelocity 75
+  s1*49/960 sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 81 s1*73/640
+  sna1*1/128-\midiVelocity 75 s1*73/640 sna1*1/128-\midiVelocity 89 s1*321/640 sna1*1/128-\midiVelocity 91
+  s1*227/1920 sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 75 s1*49/960
+  sna1*1/128-\midiVelocity 81 s1*469/1920 sna1*1/128-\midiVelocity 91 s1*11/96 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*77/320
+  sna1*1/128-\midiVelocity 91 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*107/1920
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 91 s1*73/640 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 91 s1*931/1920
+  sna1*1/128-\midiVelocity 75 s1*1603/640 sna1*1/128-\midiVelocity 91 s1*473/960 sna1*1/128-\midiVelocity 91
+  s1*191/384 sna1*1/128-\midiVelocity 91 s1*473/960 sna1*1/128-\midiVelocity 91 s1*461/960
+  sna1*1/128-\midiVelocity 91 s1*191/384 sna1*1/128-\midiVelocity 91 s1*191/384 sna1*1/128-\midiVelocity 91
+  s1*473/960 sna1*1/128-\midiVelocity 91 s1*931/1920 sna1*1/128-\midiVelocity 91 s1*461/1920
+  sna1*1/128-\midiVelocity 81 s1*77/320 sna1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 81
+  s1*47/192 sna1*1/128-\midiVelocity 91 s1*461/1920 sna1*1/128-\midiVelocity 81 s1*47/192
+  sna1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 91
+  s1*47/192 sna1*1/128-\midiVelocity 81 s1*469/1920 sna1*1/128-\midiVelocity 91 s1*77/320
+  sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 91 s1*159/320 sna1*1/128-\midiVelocity 91
+  s1*227/960 sna1*1/128-\midiVelocity 81 s1*77/320 sna1*1/128-\midiVelocity 91 s1*437/1920
+  sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 91 s1*77/320 sna1*1/128-\midiVelocity 81
+  s1*77/320 sna1*1/128-\midiVelocity 91 s1*461/1920 sna1*1/128-\midiVelocity 81 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 81 s1*77/320
+  sna1*1/128-\midiVelocity 91 s1*469/1920 sna1*1/128-\midiVelocity 81 s1*19/160 sna1*1/128-\midiVelocity 46
+  s1*227/1920 sna1*1/128-\midiVelocity 89 s1*19/160 sna1*1/128-\midiVelocity 46 s1*227/1920
+  sna1*1/128-\midiVelocity 81 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*107/1920 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 89 s1*73/640
+  sna1*1/128-\midiVelocity 46 s1*227/1920 sna1*1/128-\midiVelocity 81 s1*11/96 sna1*1/128-\midiVelocity 46
+  s1*227/1920 sna1*1/128-\midiVelocity 89 s1*11/96 sna1*1/128-\midiVelocity 46 s1*227/1920
+  sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 46 s1*11/96 sna1*1/128-\midiVelocity 89
+  s1*227/1920 sna1*1/128-\midiVelocity 75 s1*11/320 sna1*1/128-\midiVelocity 75 s1*11/320
+  sna1*1/128-\midiVelocity 75 s1*13/384 sna1*1/128-\midiVelocity 81 s1*227/960 sna1*1/128-\midiVelocity 91
+  s1*47/192 sna1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 91 s1*461/1920
+  sna1*1/128-\midiVelocity 91 s1*77/320 sna1*1/128-\midiVelocity 91 s1*19/160 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*227/1920
+  sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 91
+  s1*461/1920 sna1*1/128-\midiVelocity 84 s1*223/960 sna1*1/128-\midiVelocity 89 s1*239/960
+  sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 89 s1*227/1920 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*19/160
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 89
+  s1*19/160 sna1*1/128-\midiVelocity 46 s1*73/640 sna1*1/128-\midiVelocity 81 s1*227/1920
+  sna1*1/128-\midiVelocity 46 s1*11/96 sna1*1/128-\midiVelocity 89 s1*227/1920 sna1*1/128-\midiVelocity 46
+  s1*73/640 sna1*1/128-\midiVelocity 81 s1*11/96 sna1*1/128-\midiVelocity 46 s1*251/1920
+  sna1*1/128-\midiVelocity 91 s1*227/960 sna1*1/128-\midiVelocity 91 s1*77/320 sna1*1/128-\midiVelocity 91
+  s1*17/96 sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 91 s1*19/160
+  sna1*1/128-\midiVelocity 75 s1*41/1920 sna1*1/128-\midiVelocity 75 s1*7/320 sna1*1/128-\midiVelocity 75
+  s1*5/192 sna1*1/128-\midiVelocity 75 s1*41/1920 sna1*1/128-\midiVelocity 91 s1*29/80
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 91
+  s1*947/1920 sna1*1/128-\midiVelocity 91 s1*53/960 sna1*1/128-\midiVelocity 75 s1*41/640
+  sna1*1/128-\midiVelocity 75 s1*469/1920 sna1*1/128-\midiVelocity 75 s1*19/160 sna1*1/128-\midiVelocity 84
+  s1*227/1920 sna1*1/128-\midiVelocity 52 s1*19/160 sna1*1/128-\midiVelocity 52 s1*73/640
+  sna1*1/128-\midiVelocity 52 s1*227/1920 sna1*1/128-\midiVelocity 89 s1*11/96 sna1*1/128-\midiVelocity 52
+  s1*73/640 sna1*1/128-\midiVelocity 52 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*49/960
+  sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 89 s1*227/1920
+  sna1*1/128-\midiVelocity 52 s1*227/1920 sna1*1/128-\midiVelocity 52 s1*19/160 sna1*1/128-\midiVelocity 52
+  s1*227/1920 sna1*1/128-\midiVelocity 89 s1*11/96 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75
+  s1*19/160 sna1*1/128-\midiVelocity 91 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*227/960 sna1*1/128-\midiVelocity 91
+  s1*11/30 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*33/640
+  sna1*1/128-\midiVelocity 91 s1*481/960 sna1*1/128-\midiVelocity 91 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*107/1920 sna1*1/128-\midiVelocity 85 s1*461/1920 sna1*1/128-\midiVelocity 75 s1*19/160
+  sna1*1/128-\midiVelocity 91 s1*473/960 sna1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 81
+  s1*77/320 sna1*1/128-\midiVelocity 91 s1*73/640 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 81 s1*227/1920
+  sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 91
+  s1*19/160 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*17/96
+  sna1*1/128-\midiVelocity 75 s1*11/96 sna1*1/128-\midiVelocity 91 s1*159/320 sna1*1/128-\midiVelocity 91
+  s1*19/160 sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 81 s1*77/320 sna1*1/128-\midiVelocity 91 s1*227/1920 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 81 s1*47/192
+  sna1*1/128-\midiVelocity 91 s1*11/96 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 91 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*49/960
+  sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 91 s1*5/384 sna1*1/128-\midiVelocity 91
+  s1*457/960 sna1*1/128-\midiVelocity 91 s1*1269/640 sna1*1/128-\midiVelocity 91 s1*19/160
+  sna1*1/128-\midiVelocity 52 s1*227/1920 sna1*1/128-\midiVelocity 52 s1*73/640 sna1*1/128-\midiVelocity 52
+  s1*19/160 sna1*1/128-\midiVelocity 52 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*73/640
+  sna1*1/128-\midiVelocity 52 s1*19/160 sna1*1/128-\midiVelocity 75 s1*73/640 sna1*1/128-\midiVelocity 91
+  s1*227/1920 sna1*1/128-\midiVelocity 75 s1*19/160 sna1*1/128-\midiVelocity 52 s1*227/1920
+  sna1*1/128-\midiVelocity 52 s1*19/160 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75
+  s1*47/192 sna1*1/128-\midiVelocity 75 s1*227/1920 sna1*1/128-\midiVelocity 91 s1*239/960
+  sna1*1/128-\midiVelocity 53 s1*19/160 sna1*1/128-\midiVelocity 53 s1*227/1920 sna1*1/128-\midiVelocity 53
+  s1*413/1920 sna1*1/128-\midiVelocity 53 s1*59/480 sna1*1/128-\midiVelocity 75 s1*47/384
+  sna1*1/128-\midiVelocity 91 s1*19/160 sna1*1/128-\midiVelocity 75 s1*47/384 sna1*1/128-\midiVelocity 53
+  s1*47/192 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*19/160
+  sna1*1/128-\midiVelocity 53 s1*53/960 sna1*1/128-\midiVelocity 75 s1*19/320 sna1*1/128-\midiVelocity 75
+  s1*73/640 sna1*1/128-\midiVelocity 91 s1*19/160 sna1*1/128-\midiVelocity 75 s1*17/48
+  sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*11/30 sna1*1/128-\midiVelocity 91
+  s1*11/30 sna1*1/128-\midiVelocity 75 s1*11/96 sna1*1/128-\midiVelocity 81 s1*473/960
+  sna1*1/128-\midiVelocity 91 s1*11/96 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 81 s1*49/960 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*11/96 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75
+  s1*73/640 sna1*1/128-\midiVelocity 81 s1*77/320 sna1*1/128-\midiVelocity 81 s1*227/1920
+  sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*89/240
+  sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 81 s1*11/96 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*77/320 sna1*1/128-\midiVelocity 75
+  s1*227/1920 sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 81 s1*19/160
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 81
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*77/320
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 81
+  s1*77/320 sna1*1/128-\midiVelocity 91 s1*11/30 sna1*1/128-\midiVelocity 75 s1*47/192
+  sna1*1/128-\midiVelocity 75 s1*227/1920 sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 81
+  s1*19/160 sna1*1/128-\midiVelocity 75 s1*469/1920 sna1*1/128-\midiVelocity 75 s1*19/160
+  sna1*1/128-\midiVelocity 81 s1*77/320 sna1*1/128-\midiVelocity 81 s1*469/1920 sna1*1/128-\midiVelocity 81
+  s1*17/48 sna1*1/128-\midiVelocity 75 s1*77/320 sna1*1/128-\midiVelocity 75 s1*73/640
+  sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 91 s1*227/1920 sna1*1/128-\midiVelocity 75
+  s1*47/128 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*227/1920
+  sna1*1/128-\midiVelocity 81 s1*19/160 sna1*1/128-\midiVelocity 75 s1*227/1920 sna1*1/128-\midiVelocity 91
+  s1*413/960 sna1*1/128-\midiVelocity 46 s1*53/960 sna1*1/128-\midiVelocity 91 s1*47/192
+  sna1*1/128-\midiVelocity 46 s1*469/1920 sna1*1/128-\midiVelocity 91 s1*713/1920
+  sna1*1/128-\midiVelocity 46 s1*53/960 sna1*1/128-\midiVelocity 46 s1*53/960 sna1*1/128-\midiVelocity 91
+  s1*191/384 sna1*1/128-\midiVelocity 91 s1*469/960 sna1*1/128-\midiVelocity 91 s1*473/960
+  sna1*1/128-\midiVelocity 91 s1*947/1920 sna1*1/128-\midiVelocity 91 s1*191/384 sna1*1/128-\midiVelocity 91
+  s1*159/320 sna1*1/128-\midiVelocity 91 s1*449/960 sna1*1/128-\midiVelocity 91 s1*979/1920
+  sna1*1/128-\midiVelocity 91 s1*191/384 sna1*1/128-\midiVelocity 91 s1*97/192 sna1*1/128-\midiVelocity 91
+  s1*89/192 sna1*1/128-\midiVelocity 91 s1*191/384 sna1*1/128-\midiVelocity 91 s1*947/1920
+  sna1*1/128-\midiVelocity 91 s1*159/320 sna1*1/128-\midiVelocity 91 s1*147/320 sna1*1/128-\midiVelocity 85
+  s1*321/640 sna1*1/128-\midiVelocity 91 s1*159/320 sna1*1/128-\midiVelocity 91 s1*47/192
+  sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 81
+  s1*469/1920 sna1*1/128-\midiVelocity 89 s1*227/960 sna1*1/128-\midiVelocity 81 s1*47/192
+  sna1*1/128-\midiVelocity 89 s1*77/320 sna1*1/128-\midiVelocity 81 s1*49/960 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 89 s1*47/192 sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 89
+  s1*239/960 sna1*1/128-\midiVelocity 81 s1*77/320 sna1*1/128-\midiVelocity 91 s1*151/640
+  sna1*1/128-\midiVelocity 84 s1*53/960 sna1*1/128-\midiVelocity 78 s1*107/1920 sna1*1/128-\midiVelocity 78
+  s1*53/960 sna1*1/128-\midiVelocity 78 s1*53/960 sna1*1/128-\midiVelocity 91 s1*77/320
+  sna1*1/128-\midiVelocity 84 s1*461/1920 sna1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 84
+  s1*47/192 sna1*1/128-\midiVelocity 91 s1*227/1920 sna1*1/128-\midiVelocity 78 s1*107/1920
+  sna1*1/128-\midiVelocity 78 s1*53/960 sna1*1/128-\midiVelocity 84 s1*227/1920 sna1*1/128-\midiVelocity 78
+  s1*53/960 sna1*1/128-\midiVelocity 78 s1*107/1920 sna1*1/128-\midiVelocity 91 s1*89/384
+  sna1*1/128-\midiVelocity 84 s1*47/192 sna1*1/128-\midiVelocity 89 s1*47/192 sna1*1/128-\midiVelocity 84
+  s1*47/192 sna1*1/128-\midiVelocity 89 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*19/160 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 89 s1*77/320
+  sna1*1/128-\midiVelocity 84 s1*47/192 sna1*1/128-\midiVelocity 89 s1*461/1920 sna1*1/128-\midiVelocity 81
+  s1*77/320 sna1*1/128-\midiVelocity 89 s1*73/640 sna1*1/128-\midiVelocity 75 s1*107/1920
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*73/640 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 89 s1*469/1920
+  sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 89 s1*77/320 sna1*1/128-\midiVelocity 81
+  s1*77/320 sna1*1/128-\midiVelocity 89 s1*461/1920 sna1*1/128-\midiVelocity 81 s1*223/960
+  sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*107/1920
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75
+  s1*17/1920 sna1*1/128-\midiVelocity 75 s1*3/320 sna1*1/128-\midiVelocity 75 s1*17/1920
+  sna1*1/128-\midiVelocity 75 s1*17/1920 sna1*1/128-\midiVelocity 75 s1*3/320 sna1*1/128-\midiVelocity 75
+  s1*17/1920 sna1*1/128-\midiVelocity 75 s1*17/1920 sna1*1/128-\midiVelocity 89 s1*713/1920
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 89
+  s1*473/960 sna1*1/128-\midiVelocity 89 s1*107/1920 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*47/192 sna1*1/128-\midiVelocity 75 s1*227/1920 sna1*1/128-\midiVelocity 91
+  s1*227/1920 sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 81 s1*73/640 sna1*1/128-\midiVelocity 78 s1*3/320 sna1*1/128-\midiVelocity 75
+  s1*17/1920 sna1*1/128-\midiVelocity 75 s1*17/1920 sna1*1/128-\midiVelocity 78 s1*17/1920
+  sna1*1/128-\midiVelocity 75 s1*3/320 sna1*1/128-\midiVelocity 78 s1*17/1920 sna1*1/128-\midiVelocity 75
+  s1*13/960 sna1*1/128-\midiVelocity 91 s1*89/240 sna1*1/128-\midiVelocity 78 s1*53/960
+  sna1*1/128-\midiVelocity 78 s1*53/960 sna1*1/128-\midiVelocity 91 s1*321/640 sna1*1/128-\midiVelocity 91
+  s1*73/640 sna1*1/128-\midiVelocity 78 s1*53/960 sna1*1/128-\midiVelocity 78 s1*107/1920
+  sna1*1/128-\midiVelocity 91 s1*679/1920 sna1*1/128-\midiVelocity 75 s1*107/1920
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 91
+  s1*89/240 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 91 s1*947/1920 sna1*1/128-\midiVelocity 91 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*49/960 sna1*1/128-\midiVelocity 75 s1*47/192 sna1*1/128-\midiVelocity 75 s1*73/640
+  sna1*1/128-\midiVelocity 91 s1*461/960 sna1*1/128-\midiVelocity 91 s1*239/960 sna1*1/128-\midiVelocity 84
+  s1*227/960 sna1*1/128-\midiVelocity 91 s1*47/384 sna1*1/128-\midiVelocity 78 s1*107/1920
+  sna1*1/128-\midiVelocity 78 s1*53/960 sna1*1/128-\midiVelocity 84 s1*227/1920 sna1*1/128-\midiVelocity 78
+  s1*53/960 sna1*1/128-\midiVelocity 78 s1*107/1920 sna1*1/128-\midiVelocity 91 s1*227/1920
+  sna1*1/128-\midiVelocity 78 s1*47/192 sna1*1/128-\midiVelocity 78 s1*73/640 sna1*1/128-\midiVelocity 91
+  s1*457/960 sna1*1/128-\midiVelocity 91 s1*19/160 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 91
+  s1*227/1920 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*107/1920
+  sna1*1/128-\midiVelocity 81 s1*469/1920 sna1*1/128-\midiVelocity 91 s1*19/160 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 91 s1*19/160
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 91
+  s1*69/640
 }
 
 \score {
@@ -1577,12 +1552,16 @@ percussionPlayback = \drummode {
       \scoreMeter \scoreKey \clef treble
       \piccolos
     }
-    \new DrumStaff \with { instrumentName = "Percussion" shortInstrumentName = "Perc." drumStyleTable = #ceremonialPercussionStyle } {
+    \new DrumStaff \with {
+      instrumentName = "Snare drum"
+      shortInstrumentName = "Sn. Dr."
+      drumStyleTable = #(alist->hash-table '((acousticsnare default #f 0)))
+      \override StaffSymbol.line-count = #1
+      \override BarLine.bar-extent = #'(-1 . 1)
+    } {
       \scoreMeter
-      <<
-        \new DrumVoice { \voiceOne \percussionOne }
-        \new DrumVoice { \voiceTwo \percussionTwo }
-      >>
+      \stemUp
+      \snareDrum
     }
   >>
   \layout {
@@ -1684,14 +1663,13 @@ percussionPlayback = \drummode {
       \piccolosPlayback
     }
     \new DrumStaff \with {
-      instrumentName = "Percussion"
-      midiInstrument = "orchestra kit"
-      drumPitchTable = #(alist->hash-table midiDrumPitches)
+      instrumentName = "Snare drum"
+      midiInstrument = "standard kit"
     } {
       \set DrumStaff.midiExpression = #(/ 91 100)
       \set DrumStaff.midiReverbLevel = #(/ 28 127)
       \set DrumStaff.midiChorusLevel = #0
-      \percussionPlayback
+      \snareDrumPlayback
     }
   >>
   \midi {
