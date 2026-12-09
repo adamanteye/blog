@@ -38,7 +38,7 @@ trumpetsOne = \fixed c' {
   <e a e'>2 <e b>2 |
   <f c'>1 |
   % Measure 9
-  r8 <f bes d' f'>16 <f bes d' f'>16 <f bes d' f'>8 r8 r8 <g c' e' g'>16 <g c' e' g'>16 <g c' e' g'>8 r8 |
+  r8 <bes d' f'>16 <bes d' f'>16 <bes d' f'>8 r8 r8 <c' e' g'>16 <c' e' g'>16 <c' e' g'>8 r8 |
   <f a d'>8 <a d'>16 <a d'>16 <a d'>16 <a d'>16 <a d'>16 <a d'>16 <a d'>8 r8 r8. a16 |
   <a f'>8. d'16 f'4. d'8 f'8 d'8 |
   f'8. d'16 c'4 c'4 a16 c'16 a16 g16 |
@@ -69,9 +69,9 @@ trumpetsOne = \fixed c' {
   r8 <a d'>16 <a d'>16 <g c'>8 <g c'>8 a8 a8 <d' a'>4 |
   d'8 <a d' a'>16 <d' a'>16 <d' a'>8 r8 r8 <d' a'>16 <d' a'>16 <d' a'>8 r8 |
   r8 <f d' f'>16 <f d' f'>16 <f d' f'>8 <a d'>8 <g g'>2 |
-  <e a e'>2 <e g b>2 |
+  <a e'>2 <e g b>2 |
   <f a c'>2 <f a c'>4 r8 c'8 |
-  d'8 <f bes d' f'>16 <f bes d' f'>16 <f bes d' f'>8 r8 d'8 <e g c' e' g'>16 <e g c' e' g'>16 <e g c' e' g'>8 a16 d'16 |
+  d'8 <bes d' f'>16 <bes d' f'>16 <bes d' f'>8 r8 d'8 <c' e' g'>16 <c' e' g'>16 <c' e' g'>8 a16 d'16 |
   <f a d'>8 <a d'>8 <a d'>16 <a d'>16 <a d'>16 <a d'>16 <a d'>32 <a d'>8 r16. r4 |
   % Measure 41
   r4 e8 f8 r2 |
@@ -189,10 +189,10 @@ hornsOne = \fixed c' {
   % Measure 81
   a,4. g,8 a,2 |
   r8 g,8 <a, f>8 <c a>8 <g, d g>2 |
-  <a, c e>2 <g, b, e g b>2 |
+  <a, c e>2 <g, b, e b>2 |
   <a, c f a>2 f4. r8 |
-  <bes,, f, bes,>2 <c, g, c>2 |
-  <d, f, a,>2 <d, f, a, d a d'>8 r8 r4 |
+  <f, bes,>2 <g, c>2 |
+  <f, a,>2 <f, d a d'>8 r8 r4 |
 }
 
 hornsTwo = \fixed c' {
@@ -360,8 +360,8 @@ trombonesOne = \fixed c' {
   r8 <c,, c,>8 <d,, d,>8 <f,, f,>8 g,,2 |
   a,,2 <e,, e,>2 |
   <f,, f,>2 <f,, f,>4. r8 |
-  <bes,,, bes,, f, bes,>2 <c,, c, g, c>2 |
-  <d,, d, f, a,>2 <d,, d, f, a,>8 r8 r4 |
+  <bes,, f, bes,>2 <c, g, c>2 |
+  <d, f, a,>2 <d, f, a,>8 r8 r4 |
 }
 
 trombonesTwo = \fixed c' {
@@ -396,7 +396,7 @@ tubas = \fixed c' {
   a,,,2. r4 |
   d,,4. c,,8 d,,2 |
   d,,8 c,,8 d,,8 f,,8 g,,2 |
-  <a,,, a,,>2 e,,2 |
+  a,,,2 e,,2 |
   f,,1 |
   % Measure 9
   bes,,,2 c,,2 |
@@ -429,10 +429,10 @@ tubas = \fixed c' {
   d,,4. c,,8 d,,4 c,,4 |
   a,,,8 a,,,8~ a,,,4 a,,,2 |
   d,,4. c,,8 d,,2 |
-  d,,8 c,,8 d,,8 f,,8 <g,,, g,,>2 |
-  <a,,, a,,>2 <e,,, e,,>2 |
-  <f,,, f,,>2. r4 |
-  <bes,,, bes,,>2 <c,, c,>2 |
+  d,,8 c,,8 d,,8 f,,8 g,,,2 |
+  a,,,2 e,,,2 |
+  f,,,2. r4 |
+  bes,,,2 c,,2 |
   d,,4 d,,4 d,,32 d,,8 r16. r4 |
   % Measure 41
   d,,2.~ d,,8 c,,8 |
@@ -552,102 +552,203 @@ piccolos = \fixed c' {
 
 snareDrum = \drummode {
   % Measure 1
-  sna16-> r16 sna16 sna16 r8 sna16 sna16 sna16-> r8. r4 |
-  sna16-> sna16 sna16 r8. sna16 r16 sna16-> r8. r4 |
-  sna16-> r8. r8 sna16-> sna16-> sna16-> r8. r4 |
-  sna16-> r16 sna16 sna16 sna16-> r16 sna16 r16 sna16-> r16 sna16 sna16 sna16 r8. |
-  sna16-> r8. r8 sna16 sna16 sna16-> r8. r4 |
-  sna16-> sna16 sna16 r8. sna16 r16 sna16-> r8. r4 |
-  sna16-> r8. sna16-> r16 sna16 r16 sna16-> r16 sna16 sna16 sna16 r16 sna16 sna16 |
-  sna16-> r16 sna16 sna16 sna16 r16 sna16 r16 sna16-> r8. r4 |
+  sna16 r16 sna16 sna16 r8 sna16 sna16 sna16 r8. r4 |
+  sna16 sna16 sna16 r8. sna16 r16 sna16 r8. r4 |
+  sna16 r8. r8 sna16 sna16 sna16 r8. r4 |
+  sna16 r16 sna16 sna16 sna16 r16 sna16 r16 sna16 r16 sna16 sna16 sna16 r8. |
+  sna16 r8. r8 sna16 sna16 sna16 r8. r4 |
+  sna16 sna16 sna16 r8. sna16 r16 sna16 r8. r4 |
+  sna16 r8. sna16-> r16 sna16 r16 sna16 r16 sna16 sna16 sna16 r16 sna16 sna16 |
+  sna16 r16 sna16 sna16 sna16 r16 sna16 r16 sna16 r8. r4 |
   % Measure 9
-  sna16-> r16 sna16 sna16 sna16 r8. sna16-> r16 sna16 sna16 sna16 r8. |
-  sna16-> r16 sna16 sna16 sna16-> r16 sna16 sna16 sna16-> r8. r4 |
-  sna16-> r8. r2. |
+  sna16 r16 sna16 sna16 sna16 r8. sna16 r16 sna16 sna16 sna16 r8. |
+  sna16 r16 sna16 sna16 sna16 r16 sna16 sna16 sna16 r8. r4 |
   R1 |
-  r2 sna16-> r8. r4 |
-  sna16-> r8. r4 sna16-> r8. r4 |
-  sna16-> r8. r4 sna16-> r8. r4 |
-  sna16-> r8. r4 sna16-> r8. r4 |
+  R1 |
+  R1 |
+  R1 |
+  r2 sna16 r8. r4 |
+  sna16 r8. r4 sna16 r8. r4 |
   % Measure 17
-  sna16-> r8. r4 sna16-> r8. sna16 r8. |
-  sna16-> r8. sna16 r8. sna16-> r8. sna16 r8. |
-  sna16-> r8. sna16 r8. sna16-> r8. sna16 r8. |
-  sna16-> r8. sna16 r8. sna16-> r8. r4 |
-  r32 sna16-> r8 r32 sna16 r8. sna16-> r8. sna16 r8. |
-  sna16-> r8. sna16 r8. sna16-> r8. sna16 sna16 sna16 sna16 |
-  sna16-> r8. sna16 r8. sna16-> r8. sna16 r16 sna16 r16 |
-  sna16-> r16 sna16 r16 sna16 sna16 sna16 sna16 sna16-> r16 sna16 r16 sna16 r16 sna16 r16 |
+  sna16 r8. r2 sna16 r8. |
+  r4 sna16 r8. r4 sna16 r8. |
+  r4 sna16 r8. sna16 r8. sna16 r8. |
+  sna16 r8. sna16 r8. sna16 r8. r4 |
+  r32 sna16 r8 r32 sna16 r8. sna16 r8. sna16 r8. |
+  sna16 r8. sna16 r8. sna16 r8. sna16 sna16 sna16 sna16 |
+  sna16 r8. sna16 r8. sna16 r8. sna16 r16 sna16 r16 |
+  sna16 r16 sna16 r16 sna16 sna16 sna16 sna16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 |
   % Measure 25
-  sna16-> r16 sna16 r16 sna16 r16 sna16 r16 sna16-> r16 sna16 sna32 sna32 sna16 r8. |
-  sna16-> r8. sna16-> r8. sna16-> r8. sna16-> r8. |
-  sna16-> r16 sna16 sna16 sna16 r16 sna16 sna16 sna16-> r8. sna16 r8. |
-  sna16-> r8. sna16 r8. sna16-> r16 sna16 sna16 sna16 r16 sna16 sna16 |
-  sna16-> r16 sna16 r16 sna16 r16 sna16 r16 sna16-> r16 sna16 r16 sna16 r16 sna16 r16 |
-  sna16-> r8. sna16-> r8. sna16-> r8 sna16 sna16-> r16 sna32 sna32 sna32 sna32 |
-  sna16-> r8. r8 sna16 sna16 sna16-> r8. r4 |
-  sna16-> sna16 sna16 r8. sna16 r16 sna16-> r16 sna16 r16 sna16 r16 sna16 r16 |
+  sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 sna32 sna32 sna16 r8. |
+  sna16 r8. sna16 r8. sna16 r8. sna16 r8. |
+  sna16 r16 sna16 sna16 sna16 r16 sna16 sna16 sna16 r8. sna16 r8. |
+  sna16 r8. sna16 r8. sna16 r16 sna16 sna16 sna16 r16 sna16 sna16 |
+  sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 |
+  sna16 r8. sna16 r8. sna16 r8 sna16 sna16 r16 sna32 sna32 sna32 sna32 |
+  sna16 r8. r8 sna16 sna16 sna16 r8. r4 |
+  sna16 sna16 sna16 r8. sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 |
   % Measure 33
-  sna16-> r16 sna16 r16 sna16 r16 sna16 sna16 sna16-> r16 sna16 r16 sna16 r16 sna16 r16 |
-  sna16-> r16 sna16 sna16 sna16 r16 sna16 r16 sna16-> r16 sna16 sna16 sna16 r8. |
-  sna16-> r8. r8 sna16 sna16 sna16-> r8. r4 |
-  sna16-> sna16 sna16-> r8. sna16 r16 sna16-> r8. r4 |
-  sna16-> r8. sna16-> r8. sna16-> r16 sna16 sna16 sna16 r16 sna16 sna16 |
-  sna16-> r16 sna16 sna16 r8 sna16 r16 sna16-> r8. r4 |
-  sna16-> r16 sna16 sna16 sna16 r8. sna16-> r16 sna16 sna16 sna16 r8. |
-  sna16-> r16 sna16 sna16 sna16-> r16 sna16 sna16 sna32-> sna16-> r8 r32 r4 |
+  sna16 r16 sna16 r16 sna16 r16 sna16 sna16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 |
+  sna16 r16 sna16 sna16 sna16 r16 sna16 r16 sna16 r16 sna16 sna16 sna16 r8. |
+  sna16 r8. r8 sna16 sna16 sna16 r8. r4 |
+  sna16 sna16 sna16 r8. sna16 r16 sna16 r8. r4 |
+  sna16 r8. sna16-> r8. sna16 r16 sna16 sna16 sna16 r16 sna16 sna16 |
+  sna16 r16 sna16 sna16 r8 sna16 r16 sna16 r8. r4 |
+  sna16 r16 sna16 sna16 sna16 r8. sna16 r16 sna16 sna16 sna16 r8. |
+  sna16 r16 sna16 sna16 sna16 r16 sna16 sna16 sna32 sna16-> r8 r32 r4 |
   % Measure 41
-  sna16-> r8. r2. |
+  sna16 r8. r2. |
   R1 |
-  sna16-> r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 |
-  sna16-> r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r8. sna16 r16 |
-  sna16-> r8. sna16 r16 sna16 r16 sna16 r8. sna16 r16 sna16 r16 |
-  sna16-> r16 sna16 r16 sna16 r8. sna16 r16 sna16 r16 sna16 sna16 sna16 r16 |
-  sna16-> r16 sna16-> r16 r4 sna16 r16 sna16-> r16 r4 |
-  sna16-> r8. r8 sna16 r16 sna16 r8. r4 |
+  r8 sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 |
+  sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r16 sna16 r8. sna16 r16 |
+  sna16 r8. sna16 r16 sna16 r16 sna16 r8. sna16 r16 sna16 r16 |
+  sna16 r16 sna16 r16 sna16 r8. sna16 r16 sna16 r16 sna16 sna16 sna16 r16 |
+  r8 sna16-> r16 r4 sna16 r16 sna16-> r16 r4 |
+  sna16 r8. r8 sna16 r16 sna16 r8. r4 |
   % Measure 49
-  sna16-> r16 sna16 sna16 sna16 sna16 sna16 r16 sna16 r16 sna16 r16 sna16 r8. |
+  sna16 r16 sna16 sna16 sna16 sna16 sna16 r16 sna16 r16 sna16 r16 sna16 r8. |
   sna16 r16 sna16 sna16 sna16 sna16 sna16 r16 r4 sna16 r8. |
   sna16 r16 sna16 sna16 sna16 sna16 sna16 r8. sna16 r16 sna16 r8. |
   sna16 r16 sna16 sna16 sna16 sna16 sna16 r8. sna16 sna16 sna16 r8. |
-  sna16-> r8. r8 sna16 r8. sna16 r16 sna16 r8. |
+  sna16 r8. r8 sna16 r8. sna16 r16 sna16 r8. |
   sna16 r16 sna16 r8. sna16 r16 sna16 r8. sna16 r8. |
   sna16 r8. r8 sna16 r8. sna16 r16 sna16 r8. |
-  sna16-> r16 sna16 r16 r4 sna16 r16 sna16 r16 sna16 r16 sna16 r16 |
+  sna16 r16 sna16 r16 r4 sna16 r16 sna16 r16 sna16 r16 sna16 r16 |
   % Measure 57
-  sna16-> r4. sna16 sna16-> r8. sna16 r8. |
-  sna16-> r8. r8 sna16 sna16 sna16-> r8. r4 |
-  sna16-> r8. r4 sna16-> r8. r4 |
-  sna16-> r8. r4 sna16-> r8. r4 |
-  sna16-> r8. r4 sna16-> r8. r4 |
-  sna16-> r8. r4 sna16-> r8. r4 |
-  sna16-> r8. r4 r32 sna16-> r8 r32 r4 |
-  sna16-> r8. r4 sna16-> r8. r4 |
+  sna16 r4. sna16 r4 sna16 r8. |
+  sna16 r8. r8 sna16 sna16 sna16 r8. r4 |
+  sna16 r8. r2. |
+  R1 |
+  R1 |
+  R1 |
+  R1 |
+  R1 |
   % Measure 65
-  sna16-> r8. r4 sna16-> r8. r8. r32 sna32->~ |
-  sna32 r8. r32 r4 sna16-> r8. r4 |
-  sna16-> r8. sna16 r8. sna16-> r8. sna16 r8. |
-  sna16-> r8. sna16 r8. sna16-> r8. sna16 sna16 sna16 sna16 |
-  sna16-> r8. sna16 r8. sna16-> r8. sna16 r8. |
-  sna16-> r8. sna16 sna16 sna16 sna16 sna16-> r8. sna16 r8. |
-  sna16-> r8. sna16 r8. sna16-> r16 sna16 sna16 sna16 r16 sna16 sna16 |
-  sna16-> r8. sna16 r8. sna16-> r8. sna16 r8. |
+  R1 |
+  R1 |
+  sna16 r8. sna16 r8. sna16 r8. sna16 r8. |
+  sna16 r8. sna16 r8. sna16 r8. sna16 sna16 sna16 sna16 |
+  sna16 r8. sna16 r8. sna16 r8. sna16 r8. |
+  sna16 r8. sna16 sna16 sna16 sna16 sna16 r8. sna16 r8. |
+  sna16 r8. sna16 r8. sna16 r16 sna16 sna16 sna16 r16 sna16 sna16 |
+  sna16 r8. sna16 r8. sna16 r8. sna16 r8. |
   % Measure 73
-  sna16-> r16 sna16 sna16 sna16 r16 sna16 sna16 sna16-> r8. sna16 r8. |
-  sna16-> r8. sna16 r8. sna16-> r16 sna16 sna16 sna16 r16 sna16 sna16 |
-  sna16-> r8. sna16 r8. sna16-> r8. sna16 r8. |
-  sna16-> r8. sna16 r8. sna16 r16 sna16 sna16 sna16 r16 sna32 sna32 sna32 sna32 |
-  sna32-> sna32 sna32 sna16 r16. r8 sna16 sna16 sna16-> r8. r4 |
-  sna16-> sna16 sna16 r8. sna16 r16 sna16-> r16 sna16 sna16 sna16 r16 sna32 sna32 sna32 sna32 |
-  sna16-> r8. r8 sna16 sna16 sna16-> r8. r4 |
-  sna16-> r16 sna16 sna16 sna16-> r8. r8 sna16 sna16 sna16-> r8. |
+  sna16 r16 sna16 sna16 sna16 r16 sna16 sna16 sna16 r8. sna16 r8. |
+  sna16 r8. sna16 r8. sna16 r16 sna16 sna16 sna16 r16 sna16 sna16 |
+  sna16 r8. sna16 r8. sna16 r8. sna16 r8. |
+  sna16 r8. sna16 r8. sna16 r16 sna16 sna16 sna16 r16 \tuplet 7/4 { sna32 sna32 sna32 sna32 sna32 sna32 sna32 } |
+  sna16 r8. r8 sna16 sna16 sna16 r8. r4 |
+  sna16 sna16 sna16 r8. sna16 r16 sna16 r16 sna16 sna16 sna16 r16
+  \tuplet 7/4 { sna32 sna32 sna32 sna32 sna32 sna32 sna32 } |
+  sna16 r8. r8 sna16 sna16 sna16 r8. r4 |
+  sna16 r16 sna16 sna16 sna16 r8. r8 sna16 sna16 sna16-> r8. |
   % Measure 81
-  sna16-> r8. r8 sna16 sna16 sna16-> r8. r4 |
-  sna16-> sna16 sna16 r8. sna16 r16 sna16-> r8. r4 |
-  sna16-> r8. sna16 r8. sna16-> r16 sna16 sna16 sna16 r16 sna16 sna16 |
-  sna16-> r16 sna16 r8. sna16 r16 sna16-> r8. r4 |
-  sna16-> r16 sna16 sna16 sna16 r8. sna16-> r16 sna16 sna16 sna16 r8. |
-  sna16-> r16 sna16 sna16 sna16-> r16 sna16 sna16 sna16-> r8. r4 |
+  sna16 r8. r8 sna16 sna16 sna16 r8. r4 |
+  sna16 sna16 sna16 r8. sna16 r16 sna16 r8. r4 |
+  sna16 r8. sna16 r8. sna16 r16 sna16 sna16 sna16 r16 sna16 sna16 |
+  sna16 r16 sna16 r8. sna16 r16 sna16 r8. r4 |
+  sna16 r16 sna16 sna16 sna16 r8. sna16 r16 sna16 sna16 sna16 r8. |
+  sna16 r16 sna16 sna16 sna16 r16 sna16 sna16 sna16 r8. r4 |
+}
+
+bassDrum = \drummode {
+  % Measure 1
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 bd4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  % Measure 9
+  bd4 r4 bd4 r4 |
+  bd4 bd4 bd4 r4 |
+  bd4 r2. |
+  R1 |
+  r2 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  % Measure 17
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  r32 bd16 r8 r32 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  % Measure 25
+  bd4 r4 bd4 r4 |
+  bd4 bd4 bd4 bd4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 bd4 bd4 bd4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  % Measure 33
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd8 bd16 r16 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 bd4 bd4 r4 |
+  % Measure 41
+  bd4 r2. |
+  R1 |
+  bd4 r2. |
+  bd4 r2. |
+  bd4 r2. |
+  bd4 r2. |
+  bd4 r2. |
+  bd4 r2. |
+  % Measure 49
+  bd4 r2. |
+  R1 |
+  R1 |
+  R1 |
+  bd4 r2. |
+  R1 |
+  R1 |
+  bd4 r2. |
+  % Measure 57
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 r32 bd16 r8 r32 r4 |
+  bd4 r4 bd4 r4 |
+  % Measure 65
+  bd4 r4 bd4 r8. r32 bd32~ |
+  bd32 r8. r32 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  % Measure 73
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r2. |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 bd4 r2 |
+  % Measure 81
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 r4 bd4 r4 |
+  bd4 bd4 bd4 r4 |
 }
 
 % Playback of the ceremonial arrangement.
@@ -667,8 +768,8 @@ trumpetsPlaybackOne = \fixed c' {
   s1*131/960 g1*457/960-\midiVelocity 88
   s1*1/80 <e a e'>1*953/1920-\midiVelocity 88 s1*1/80 <e b>1*473/960-\midiVelocity 88
   s1*1/80 <f c'>1*1891/1920-\midiVelocity 88
-  s1*133/960 <f bes d' f'>1*7/120-\midiVelocity 81 s1*1/192 <f bes d' f'>1*13/240-\midiVelocity 81 s1*3/640 <f bes d' f'>1*37/320-\midiVelocity 88
-  s1*497/1920 <g c' e' g'>1*37/640-\midiVelocity 81 s1*1/192 <g c' e' g'>1*37/640-\midiVelocity 81 s1*1/192 <g c' e' g'>1*223/1920-\midiVelocity 88
+  s1*133/960 <bes d' f'>1*7/120-\midiVelocity 81 s1*1/192 <bes d' f'>1*13/240-\midiVelocity 81 s1*3/640 <bes d' f'>1*37/320-\midiVelocity 88
+  s1*497/1920 <c' e' g'>1*37/640-\midiVelocity 81 s1*1/192 <c' e' g'>1*37/640-\midiVelocity 81 s1*1/192 <c' e' g'>1*223/1920-\midiVelocity 88
   s1*127/960 <f a d'>1*37/320-\midiVelocity 88 s1*1/96 <a d'>1*7/120-\midiVelocity 81 s1*1/192 <a d'>1*37/640-\midiVelocity 81
   s1*1/192 <a d'>1*13/240-\midiVelocity 88 s1*3/640 <a d'>1*37/640-\midiVelocity 81 s1*1/192 <a d'>1*37/640-\midiVelocity 81
   s1*1/192 <a d'>1*37/640-\midiVelocity 81 s1*1/192 <a d'>1*9/80-\midiVelocity 88
@@ -733,11 +834,11 @@ trumpetsPlaybackOne = \fixed c' {
   s1*101/384 <d' a'>1*37/640-\midiVelocity 81 s1*1/192 <d' a'>1*37/640-\midiVelocity 81 s1*1/192 <d' a'>1*223/1920-\midiVelocity 88
   s1*101/384 <f d' f'>1*13/240-\midiVelocity 81 s1*3/640 <f d' f'>1*37/640-\midiVelocity 81 s1*1/192 <f d' f'>1*37/320-\midiVelocity 88
   s1*1/96 <a d'>1*223/1920-\midiVelocity 81 s1*1/96 <g g'>1*937/1920-\midiVelocity 88
-  s1*1/80 <e a e'>1*469/960-\midiVelocity 88 s1*1/80 <e g b>1*929/1920-\midiVelocity 88
+  s1*1/80 <a e'>1*469/960-\midiVelocity 88 s1*1/80 <e g b>1*929/1920-\midiVelocity 88
   s1*1/80 <f a c'>1*31/64-\midiVelocity 88 s1*1/80 <f a c'>1*469/1920-\midiVelocity 88
-  s1*133/960 c'1*43/384-\midiVelocity 81 s1*19/1920 d'1*223/1920-\midiVelocity 88 s1*1/96 <f bes d' f'>1*13/240-\midiVelocity 81
-  s1*3/640 <f bes d' f'>1*37/640-\midiVelocity 81 s1*1/192 <f bes d' f'>1*37/320-\midiVelocity 88 s1*17/128 d'1*37/320-\midiVelocity 88
-  s1*1/96 <e g c' e' g'>1*37/640-\midiVelocity 81 s1*1/192 <e g c' e' g'>1*13/240-\midiVelocity 81 s1*3/640 <e g c' e' g'>1*223/1920-\midiVelocity 88
+  s1*133/960 c'1*43/384-\midiVelocity 81 s1*19/1920 d'1*223/1920-\midiVelocity 88 s1*1/96 <bes d' f'>1*13/240-\midiVelocity 81
+  s1*3/640 <bes d' f'>1*37/640-\midiVelocity 81 s1*1/192 <bes d' f'>1*37/320-\midiVelocity 88 s1*17/128 d'1*37/320-\midiVelocity 88
+  s1*1/96 <c' e' g'>1*37/640-\midiVelocity 81 s1*1/192 <c' e' g'>1*13/240-\midiVelocity 81 s1*3/640 <c' e' g'>1*223/1920-\midiVelocity 88
   s1*1/96 a1*37/640-\midiVelocity 81 s1*1/192 d'1*37/640-\midiVelocity 81 s1*1/192 <f a d'>1*9/80-\midiVelocity 88
   s1*19/1920 <a d'>1*37/320-\midiVelocity 81 s1*1/96 <a d'>1*37/640-\midiVelocity 88 s1*1/192 <a d'>1*37/640-\midiVelocity 81
   s1*1/192 <a d'>1*13/240-\midiVelocity 81 s1*3/640 <a d'>1*7/120-\midiVelocity 81 s1*1/192 <a d'>1*37/1920-\midiVelocity 88
@@ -867,10 +968,10 @@ hornsPlaybackOne = \fixed c' {
   s1*509/1920 a,1*703/1920-\midiVelocity 82 s1*1/80 g,1*37/320-\midiVelocity 75 s1*1/96 a,1*469/960-\midiVelocity 82
   s1*43/320 g,1*37/320-\midiVelocity 75 s1*1/96 <a, f>1*223/1920-\midiVelocity 82 s1*1/96 <c a>1*43/384-\midiVelocity 75
   s1*19/1920 <g, d g>1*913/1920-\midiVelocity 82
-  s1*1/80 <a, c e>1*469/960-\midiVelocity 82 s1*1/80 <g, b, e g b>1*159/320-\midiVelocity 82
+  s1*1/80 <a, c e>1*469/960-\midiVelocity 82 s1*1/80 <g, b, e b>1*159/320-\midiVelocity 82
   s1*1/80 <a, c f a>1*937/1920-\midiVelocity 82 s1*1/80 f1*221/640-\midiVelocity 82
-  s1*133/960 <bes,,-\midiVelocity 79 f,-\midiVelocity 79 bes,-\midiVelocity 82>1*469/960 s1*1/80 <c,-\midiVelocity 79 g,-\midiVelocity 79 c-\midiVelocity 82>1*63/128
-  s1*1/80 <d,-\midiVelocity 79 f,-\midiVelocity 79 a,-\midiVelocity 82>1*473/960 s1*1/80 <d,-\midiVelocity 79 f,-\midiVelocity 79 a,-\midiVelocity 79 d-\midiVelocity 82 a-\midiVelocity 82 d'-\midiVelocity 79>1*37/320
+  s1*133/960 <f,-\midiVelocity 79 bes,-\midiVelocity 82>1*469/960 s1*1/80 <g,-\midiVelocity 79 c-\midiVelocity 82>1*63/128
+  s1*1/80 <f,-\midiVelocity 79 a,-\midiVelocity 82>1*473/960 s1*1/80 <f,-\midiVelocity 79 d-\midiVelocity 82 a-\midiVelocity 82 d'-\midiVelocity 79>1*37/320
 }
 
 hornsPlaybackTwo = \fixed c' {
@@ -1071,8 +1172,8 @@ trombonesPlaybackOne = \fixed c' {
   s1*19/1920 g,,1*913/1920-\midiVelocity 78
   s1*1/80 a,,1*469/960-\midiVelocity 78 s1*1/80 <e,, e,>1*159/320-\midiVelocity 78
   s1*1/80 <f,, f,>1*937/1920-\midiVelocity 78 s1*1/80 <f,, f,>1*221/640-\midiVelocity 78
-  s1*133/960 <bes,,,-\midiVelocity 78 bes,,-\midiVelocity 78 f,-\midiVelocity 77 bes,-\midiVelocity 77>1*469/960 s1*1/80 <c,,-\midiVelocity 78 c,-\midiVelocity 78 g,-\midiVelocity 77 c-\midiVelocity 77>1*63/128
-  s1*1/80 <d,,-\midiVelocity 78 d,-\midiVelocity 78 f,-\midiVelocity 77 a,-\midiVelocity 77>1*473/960 s1*1/80 <d,,-\midiVelocity 78 d,-\midiVelocity 78 f,-\midiVelocity 77 a,-\midiVelocity 77>1*37/320
+  s1*133/960 <bes,,-\midiVelocity 78 f,-\midiVelocity 77 bes,-\midiVelocity 77>1*469/960 s1*1/80 <c,-\midiVelocity 78 g,-\midiVelocity 77 c-\midiVelocity 77>1*63/128
+  s1*1/80 <d,-\midiVelocity 78 f,-\midiVelocity 77 a,-\midiVelocity 77>1*473/960 s1*1/80 <d,-\midiVelocity 78 f,-\midiVelocity 77 a,-\midiVelocity 77>1*37/320
 }
 
 trombonesPlaybackTwo = \fixed c' {
@@ -1108,7 +1209,7 @@ tubasPlayback = \fixed c' {
   s1*97/384 d,,1*703/1920-\midiVelocity 86 s1*1/80 c,,1*37/320-\midiVelocity 79 s1*1/96 d,,1*31/64-\midiVelocity 86
   s1*1/80 d,,1*37/320-\midiVelocity 86 s1*1/96 c,,1*9/80-\midiVelocity 79 s1*19/1920 d,,1*37/320-\midiVelocity 86
   s1*1/96 f,,1*37/320-\midiVelocity 79 s1*1/96 g,,1*457/960-\midiVelocity 86
-  s1*1/80 <a,,, a,,>1*953/1920-\midiVelocity 86 s1*1/80 e,,1*473/960-\midiVelocity 86
+  s1*1/80 a,,,1*953/1920-\midiVelocity 86 s1*1/80 e,,1*473/960-\midiVelocity 86
   s1*1/80 f,,1*1891/1920-\midiVelocity 86
   s1*1/80 bes,,,1*937/1920-\midiVelocity 86 s1*1/80 c,,1*31/64-\midiVelocity 86
   s1*1/80 d,,1*937/1920-\midiVelocity 86 s1*1/80 d,,1*9/80-\midiVelocity 86
@@ -1158,10 +1259,10 @@ tubasPlayback = \fixed c' {
   s1*1/80 a,,,1*929/1920-\midiVelocity 86
   s1*1/80 d,,1*139/384-\midiVelocity 86 s1*1/80 c,,1*9/80-\midiVelocity 79 s1*19/1920 d,,1*953/1920-\midiVelocity 86
   s1*1/80 d,,1*223/1920-\midiVelocity 86 s1*1/96 c,,1*43/384-\midiVelocity 79 s1*19/1920 d,,1*37/320-\midiVelocity 86
-  s1*1/96 f,,1*223/1920-\midiVelocity 79 s1*1/96 <g,,, g,,>1*937/1920-\midiVelocity 86
-  s1*1/80 <a,,, a,,>1*469/960-\midiVelocity 86 s1*1/80 <e,,, e,,>1*929/1920-\midiVelocity 86
-  s1*1/80 <f,,, f,,>1*1423/1920-\midiVelocity 86
-  s1*25/96 <bes,,, bes,,>1*31/64-\midiVelocity 86 s1*1/80 <c,, c,>1*937/1920-\midiVelocity 86
+  s1*1/96 f,,1*223/1920-\midiVelocity 79 s1*1/96 g,,,1*937/1920-\midiVelocity 86
+  s1*1/80 a,,,1*469/960-\midiVelocity 86 s1*1/80 e,,,1*929/1920-\midiVelocity 86
+  s1*1/80 f,,,1*1423/1920-\midiVelocity 86
+  s1*25/96 bes,,,1*31/64-\midiVelocity 86 s1*1/80 c,,1*937/1920-\midiVelocity 86
   s1*1/80 d,,1*151/640-\midiVelocity 86 s1*1/80 d,,1*151/640-\midiVelocity 86 s1*1/80 d,,1*37/1920-\midiVelocity 86
   s1*1/640 d,,1*37/320-\midiVelocity 86
   s1*707/1920 d,,1*325/384-\midiVelocity 86
@@ -1312,204 +1413,239 @@ piccolosPlayback = \fixed c' {
   s1*1/192 <d' d''>1*37/640-\midiVelocity 65 s1*1/192 <d'' d'''>1*37/320-\midiVelocity 72
 }
 
-% Keep the original attack times and the strongest velocity of each layered hit.
-snareDrumPlayback = \drummode {
-  s1*881/1920 sna1*1/128-\midiVelocity 91 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*53/960
-  sna1*1/128-\midiVelocity 75 s1*349/1920 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 91 s1*313/640 sna1*1/128-\midiVelocity 91 s1*53/960
-  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*239/960 sna1*1/128-\midiVelocity 75
-  s1*227/1920 sna1*1/128-\midiVelocity 91 s1*923/1920 sna1*1/128-\midiVelocity 91 s1*89/240
-  sna1*1/128-\midiVelocity 85 s1*53/960 sna1*1/128-\midiVelocity 85 s1*53/960 sna1*1/128-\midiVelocity 91
-  s1*191/384 sna1*1/128-\midiVelocity 91 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*49/960
-  sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 91 s1*227/1920
-  sna1*1/128-\midiVelocity 75 s1*73/640 sna1*1/128-\midiVelocity 91 s1*19/160 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 75 s1*61/960 sna1*1/128-\midiVelocity 81 s1*223/960
-  sna1*1/128-\midiVelocity 89 s1*89/240 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 89 s1*313/640 sna1*1/128-\midiVelocity 89 s1*53/960
-  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*77/320 sna1*1/128-\midiVelocity 75
-  s1*227/1920 sna1*1/128-\midiVelocity 89 s1*923/1920 sna1*1/128-\midiVelocity 89 s1*239/960
-  sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*227/1920
-  sna1*1/128-\midiVelocity 89 s1*19/160 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 81 s1*19/160 sna1*1/128-\midiVelocity 75 s1*53/960
-  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 89 s1*73/640 sna1*1/128-\midiVelocity 75
-  s1*49/960 sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 81 s1*73/640
-  sna1*1/128-\midiVelocity 75 s1*73/640 sna1*1/128-\midiVelocity 89 s1*321/640 sna1*1/128-\midiVelocity 91
-  s1*227/1920 sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 75 s1*49/960
-  sna1*1/128-\midiVelocity 81 s1*469/1920 sna1*1/128-\midiVelocity 91 s1*11/96 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*77/320
-  sna1*1/128-\midiVelocity 91 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*107/1920
-  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 91 s1*73/640 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 91 s1*931/1920
-  sna1*1/128-\midiVelocity 75 s1*1603/640 sna1*1/128-\midiVelocity 91 s1*473/960 sna1*1/128-\midiVelocity 91
-  s1*191/384 sna1*1/128-\midiVelocity 91 s1*473/960 sna1*1/128-\midiVelocity 91 s1*461/960
-  sna1*1/128-\midiVelocity 91 s1*191/384 sna1*1/128-\midiVelocity 91 s1*191/384 sna1*1/128-\midiVelocity 91
-  s1*473/960 sna1*1/128-\midiVelocity 91 s1*931/1920 sna1*1/128-\midiVelocity 91 s1*461/1920
-  sna1*1/128-\midiVelocity 81 s1*77/320 sna1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 81
-  s1*47/192 sna1*1/128-\midiVelocity 91 s1*461/1920 sna1*1/128-\midiVelocity 81 s1*47/192
-  sna1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 91
-  s1*47/192 sna1*1/128-\midiVelocity 81 s1*469/1920 sna1*1/128-\midiVelocity 91 s1*77/320
-  sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 91 s1*159/320 sna1*1/128-\midiVelocity 91
-  s1*227/960 sna1*1/128-\midiVelocity 81 s1*77/320 sna1*1/128-\midiVelocity 91 s1*437/1920
-  sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 91 s1*77/320 sna1*1/128-\midiVelocity 81
-  s1*77/320 sna1*1/128-\midiVelocity 91 s1*461/1920 sna1*1/128-\midiVelocity 81 s1*53/960
+% Play the two orchestral drum sounds on the same MIDI percussion channel.
+drumPlayback = \drummode {
+  s1*881/1920 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*227/1920 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*349/1920 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*53/960 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*313/640
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*239/960 sna1*1/128-\midiVelocity 75 s1*227/1920
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*923/1920
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*89/240 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*53/960 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*191/384
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*49/960
+  sna1*1/128-\midiVelocity 75 s1*107/1920 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*227/1920
+  sna1*1/128-\midiVelocity 75 s1*73/640 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*19/160
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*61/960 sna1*1/128-\midiVelocity 81
+  s1*223/960 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*89/240 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128
+  s1*313/640 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*77/320 sna1*1/128-\midiVelocity 75 s1*227/1920
+  <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*923/1920
+  <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*239/960 sna1*1/128-\midiVelocity 81 s1*227/1920
+  sna1*1/128-\midiVelocity 75 s1*227/1920 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*19/160
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81
+  s1*19/160 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960
+  <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*73/640 sna1*1/128-\midiVelocity 75 s1*49/960
+  sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 81 s1*73/640 sna1*1/128-\midiVelocity 75
+  s1*73/640 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*321/640
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*107/1920
+  sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 81 s1*469/1920
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*11/96 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*77/320
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*107/1920
+  sna1*1/128-\midiVelocity 75 s1*53/960 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*73/640
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*931/1920 bd1*1/128-\midiVelocity 75 s1*1603/640
+  bd1*1/128-\midiVelocity 91 s1*473/960 bd1*1/128-\midiVelocity 91 s1*191/384 bd1*1/128-\midiVelocity 91
+  s1*473/960 bd1*1/128-\midiVelocity 91 s1*461/960 <sna-\midiVelocity 46 bd-\midiVelocity 91>1*1/128
+  s1*191/384 <sna-\midiVelocity 46 bd-\midiVelocity 91>1*1/128 s1*191/384
+  <sna-\midiVelocity 46 bd-\midiVelocity 91>1*1/128 s1*473/960
+  <sna-\midiVelocity 46 bd-\midiVelocity 91>1*1/128 s1*931/1920 bd1*1/128-\midiVelocity 91 s1*461/1920
+  sna1*1/128-\midiVelocity 81 s1*77/320 bd1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 81
+  s1*47/192 bd1*1/128-\midiVelocity 91 s1*461/1920 sna1*1/128-\midiVelocity 81 s1*47/192
+  bd1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 81 s1*47/192
+  <sna-\midiVelocity 46 bd-\midiVelocity 91>1*1/128 s1*47/192 sna1*1/128-\midiVelocity 81 s1*469/1920
+  <sna-\midiVelocity 46 bd-\midiVelocity 91>1*1/128 s1*77/320 sna1*1/128-\midiVelocity 81 s1*47/192
+  <sna-\midiVelocity 46 bd-\midiVelocity 91>1*1/128 s1*159/320
+  <sna-\midiVelocity 46 bd-\midiVelocity 91>1*1/128 s1*227/960 sna1*1/128-\midiVelocity 81 s1*77/320
+  <sna-\midiVelocity 46 bd-\midiVelocity 91>1*1/128 s1*437/1920 sna1*1/128-\midiVelocity 81 s1*47/192
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*77/320 sna1*1/128-\midiVelocity 81 s1*77/320
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*461/1920 sna1*1/128-\midiVelocity 81 s1*53/960
   sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 81 s1*77/320
-  sna1*1/128-\midiVelocity 91 s1*469/1920 sna1*1/128-\midiVelocity 81 s1*19/160 sna1*1/128-\midiVelocity 46
-  s1*227/1920 sna1*1/128-\midiVelocity 89 s1*19/160 sna1*1/128-\midiVelocity 46 s1*227/1920
-  sna1*1/128-\midiVelocity 81 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
-  s1*107/1920 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 89 s1*73/640
-  sna1*1/128-\midiVelocity 46 s1*227/1920 sna1*1/128-\midiVelocity 81 s1*11/96 sna1*1/128-\midiVelocity 46
-  s1*227/1920 sna1*1/128-\midiVelocity 89 s1*11/96 sna1*1/128-\midiVelocity 46 s1*227/1920
-  sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 46 s1*11/96 sna1*1/128-\midiVelocity 89
-  s1*227/1920 sna1*1/128-\midiVelocity 75 s1*11/320 sna1*1/128-\midiVelocity 75 s1*11/320
-  sna1*1/128-\midiVelocity 75 s1*13/384 sna1*1/128-\midiVelocity 81 s1*227/960 sna1*1/128-\midiVelocity 91
-  s1*47/192 sna1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 91 s1*461/1920
-  sna1*1/128-\midiVelocity 91 s1*77/320 sna1*1/128-\midiVelocity 91 s1*19/160 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*227/1920
-  sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 91
-  s1*461/1920 sna1*1/128-\midiVelocity 84 s1*223/960 sna1*1/128-\midiVelocity 89 s1*239/960
-  sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 89 s1*227/1920 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*19/160
-  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 89
-  s1*19/160 sna1*1/128-\midiVelocity 46 s1*73/640 sna1*1/128-\midiVelocity 81 s1*227/1920
-  sna1*1/128-\midiVelocity 46 s1*11/96 sna1*1/128-\midiVelocity 89 s1*227/1920 sna1*1/128-\midiVelocity 46
-  s1*73/640 sna1*1/128-\midiVelocity 81 s1*11/96 sna1*1/128-\midiVelocity 46 s1*251/1920
-  sna1*1/128-\midiVelocity 91 s1*227/960 sna1*1/128-\midiVelocity 91 s1*77/320 sna1*1/128-\midiVelocity 91
-  s1*17/96 sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 91 s1*19/160
-  sna1*1/128-\midiVelocity 75 s1*41/1920 sna1*1/128-\midiVelocity 75 s1*7/320 sna1*1/128-\midiVelocity 75
-  s1*5/192 sna1*1/128-\midiVelocity 75 s1*41/1920 sna1*1/128-\midiVelocity 91 s1*29/80
-  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 91
-  s1*947/1920 sna1*1/128-\midiVelocity 91 s1*53/960 sna1*1/128-\midiVelocity 75 s1*41/640
-  sna1*1/128-\midiVelocity 75 s1*469/1920 sna1*1/128-\midiVelocity 75 s1*19/160 sna1*1/128-\midiVelocity 84
-  s1*227/1920 sna1*1/128-\midiVelocity 52 s1*19/160 sna1*1/128-\midiVelocity 52 s1*73/640
-  sna1*1/128-\midiVelocity 52 s1*227/1920 sna1*1/128-\midiVelocity 89 s1*11/96 sna1*1/128-\midiVelocity 52
-  s1*73/640 sna1*1/128-\midiVelocity 52 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*49/960
-  sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 89 s1*227/1920
-  sna1*1/128-\midiVelocity 52 s1*227/1920 sna1*1/128-\midiVelocity 52 s1*19/160 sna1*1/128-\midiVelocity 52
-  s1*227/1920 sna1*1/128-\midiVelocity 89 s1*11/96 sna1*1/128-\midiVelocity 75 s1*53/960
+  s1*53/960 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*47/192 sna1*1/128-\midiVelocity 81
+  s1*77/320 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*469/1920 sna1*1/128-\midiVelocity 81
+  s1*19/160 sna1*1/128-\midiVelocity 46 s1*227/1920 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128
+  s1*19/160 sna1*1/128-\midiVelocity 46 s1*227/1920 sna1*1/128-\midiVelocity 81 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 75
+  s1*53/960 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*73/640 sna1*1/128-\midiVelocity 46
+  s1*227/1920 sna1*1/128-\midiVelocity 81 s1*11/96 sna1*1/128-\midiVelocity 46 s1*227/1920
+  <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*11/96 sna1*1/128-\midiVelocity 46 s1*227/1920
+  sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 46 s1*11/96
+  <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*11/320
+  sna1*1/128-\midiVelocity 75 s1*11/320 sna1*1/128-\midiVelocity 75 s1*13/384 sna1*1/128-\midiVelocity 81
+  s1*227/960 <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*47/192
+  <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*47/192
+  <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*461/1920
+  <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*77/320
+  <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*19/160 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75
+  s1*107/1920 sna1*1/128-\midiVelocity 75 s1*53/960 <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128
+  s1*461/1920 sna1*1/128-\midiVelocity 84 s1*223/960 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128
+  s1*239/960 sna1*1/128-\midiVelocity 81 s1*47/192 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128
+  s1*227/1920 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 81 s1*19/160 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*53/960 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*19/160 sna1*1/128-\midiVelocity 46
+  s1*73/640 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 46 s1*11/96
+  <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*227/1920 sna1*1/128-\midiVelocity 46 s1*73/640
+  sna1*1/128-\midiVelocity 81 s1*11/96 sna1*1/128-\midiVelocity 46 s1*251/1920
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*227/960
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*77/320
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*17/96 sna1*1/128-\midiVelocity 75 s1*49/960
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*19/160 sna1*1/128-\midiVelocity 75 s1*41/1920
+  sna1*1/128-\midiVelocity 75 s1*7/320 sna1*1/128-\midiVelocity 75 s1*5/192 sna1*1/128-\midiVelocity 75
+  s1*41/1920 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*29/80 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*49/960 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128
+  s1*947/1920 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*41/640 sna1*1/128-\midiVelocity 75 s1*469/1920 sna1*1/128-\midiVelocity 75 s1*19/160
+  <sna-\midiVelocity 84 bd-\midiVelocity 75>1*1/128 s1*227/1920 sna1*1/128-\midiVelocity 52 s1*19/160
+  sna1*1/128-\midiVelocity 52 s1*73/640 sna1*1/128-\midiVelocity 52 s1*227/1920
+  <sna-\midiVelocity 84 bd-\midiVelocity 89>1*1/128 s1*11/96 sna1*1/128-\midiVelocity 52 s1*73/640
+  sna1*1/128-\midiVelocity 52 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 75
+  s1*107/1920 <sna-\midiVelocity 84 bd-\midiVelocity 89>1*1/128 s1*227/1920 sna1*1/128-\midiVelocity 52
+  s1*227/1920 sna1*1/128-\midiVelocity 52 s1*19/160 sna1*1/128-\midiVelocity 52 s1*227/1920
+  <sna-\midiVelocity 84 bd-\midiVelocity 89>1*1/128 s1*11/96 sna1*1/128-\midiVelocity 75 s1*53/960
   sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75
-  s1*19/160 sna1*1/128-\midiVelocity 91 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*53/960
-  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*227/960 sna1*1/128-\midiVelocity 91
-  s1*11/30 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*33/640
-  sna1*1/128-\midiVelocity 91 s1*481/960 sna1*1/128-\midiVelocity 91 s1*53/960 sna1*1/128-\midiVelocity 75
-  s1*107/1920 sna1*1/128-\midiVelocity 85 s1*461/1920 sna1*1/128-\midiVelocity 75 s1*19/160
-  sna1*1/128-\midiVelocity 91 s1*473/960 sna1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 81
-  s1*77/320 sna1*1/128-\midiVelocity 91 s1*73/640 sna1*1/128-\midiVelocity 75 s1*53/960
+  s1*19/160 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*227/1920 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*227/960
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*11/30 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*33/640 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*481/960
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*53/960 sna1*1/128-\midiVelocity 75 s1*107/1920
+  <sna-\midiVelocity 75 bd-\midiVelocity 85>1*1/128 s1*461/1920 sna1*1/128-\midiVelocity 75 s1*19/160
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*473/960
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*47/192 sna1*1/128-\midiVelocity 81 s1*77/320
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*73/640 sna1*1/128-\midiVelocity 75 s1*53/960
   sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 81 s1*227/1920
-  sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 91
-  s1*19/160 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*17/96
-  sna1*1/128-\midiVelocity 75 s1*11/96 sna1*1/128-\midiVelocity 91 s1*159/320 sna1*1/128-\midiVelocity 91
-  s1*19/160 sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 75 s1*53/960
-  sna1*1/128-\midiVelocity 81 s1*77/320 sna1*1/128-\midiVelocity 91 s1*227/1920 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 81 s1*47/192
-  sna1*1/128-\midiVelocity 91 s1*11/96 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 91 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*49/960
-  sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 91 s1*5/384 sna1*1/128-\midiVelocity 91
-  s1*457/960 sna1*1/128-\midiVelocity 91 s1*1269/640 sna1*1/128-\midiVelocity 91 s1*19/160
+  sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 75 s1*53/960
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*19/160 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*17/96 sna1*1/128-\midiVelocity 75 s1*11/96
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*159/320
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*19/160 sna1*1/128-\midiVelocity 75 s1*49/960
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*77/320
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 81 s1*47/192
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*11/96 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*53/960 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*227/1920
+  sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 75 s1*107/1920
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*5/384 sna1*1/128-\midiVelocity 81 s1*457/960
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*1269/640 bd1*1/128-\midiVelocity 91 s1*19/160
   sna1*1/128-\midiVelocity 52 s1*227/1920 sna1*1/128-\midiVelocity 52 s1*73/640 sna1*1/128-\midiVelocity 52
   s1*19/160 sna1*1/128-\midiVelocity 52 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*73/640
-  sna1*1/128-\midiVelocity 52 s1*19/160 sna1*1/128-\midiVelocity 75 s1*73/640 sna1*1/128-\midiVelocity 91
-  s1*227/1920 sna1*1/128-\midiVelocity 75 s1*19/160 sna1*1/128-\midiVelocity 52 s1*227/1920
-  sna1*1/128-\midiVelocity 52 s1*19/160 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75
-  s1*47/192 sna1*1/128-\midiVelocity 75 s1*227/1920 sna1*1/128-\midiVelocity 91 s1*239/960
-  sna1*1/128-\midiVelocity 53 s1*19/160 sna1*1/128-\midiVelocity 53 s1*227/1920 sna1*1/128-\midiVelocity 53
-  s1*413/1920 sna1*1/128-\midiVelocity 53 s1*59/480 sna1*1/128-\midiVelocity 75 s1*47/384
-  sna1*1/128-\midiVelocity 91 s1*19/160 sna1*1/128-\midiVelocity 75 s1*47/384 sna1*1/128-\midiVelocity 53
-  s1*47/192 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*19/160
-  sna1*1/128-\midiVelocity 53 s1*53/960 sna1*1/128-\midiVelocity 75 s1*19/320 sna1*1/128-\midiVelocity 75
-  s1*73/640 sna1*1/128-\midiVelocity 91 s1*19/160 sna1*1/128-\midiVelocity 75 s1*17/48
-  sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*11/30 sna1*1/128-\midiVelocity 91
-  s1*11/30 sna1*1/128-\midiVelocity 75 s1*11/96 sna1*1/128-\midiVelocity 81 s1*473/960
-  sna1*1/128-\midiVelocity 91 s1*11/96 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 81 s1*49/960 sna1*1/128-\midiVelocity 75 s1*53/960
-  sna1*1/128-\midiVelocity 75 s1*11/96 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75
-  s1*73/640 sna1*1/128-\midiVelocity 81 s1*77/320 sna1*1/128-\midiVelocity 81 s1*227/1920
-  sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81
-  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*89/240
-  sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 81 s1*11/96 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*53/960
-  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*77/320 sna1*1/128-\midiVelocity 75
-  s1*227/1920 sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 81 s1*19/160
-  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 81
-  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*77/320
-  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 81
-  s1*77/320 sna1*1/128-\midiVelocity 91 s1*11/30 sna1*1/128-\midiVelocity 75 s1*47/192
+  sna1*1/128-\midiVelocity 52 s1*19/160 sna1*1/128-\midiVelocity 75 s1*73/640
+  <sna-\midiVelocity 52 bd-\midiVelocity 91>1*1/128 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*19/160
+  sna1*1/128-\midiVelocity 52 s1*227/1920 sna1*1/128-\midiVelocity 52 s1*19/160 sna1*1/128-\midiVelocity 81
+  s1*227/1920 sna1*1/128-\midiVelocity 75 s1*47/192 sna1*1/128-\midiVelocity 75 s1*227/1920
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*239/960 sna1*1/128-\midiVelocity 53 s1*19/160
+  sna1*1/128-\midiVelocity 53 s1*227/1920 sna1*1/128-\midiVelocity 53 s1*413/1920
+  sna1*1/128-\midiVelocity 53 s1*59/480 sna1*1/128-\midiVelocity 75 s1*47/384
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*19/160 sna1*1/128-\midiVelocity 75 s1*47/384
+  sna1*1/128-\midiVelocity 53 s1*47/192 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75
+  s1*19/160 sna1*1/128-\midiVelocity 53 s1*53/960 sna1*1/128-\midiVelocity 75 s1*19/320
+  sna1*1/128-\midiVelocity 75 s1*73/640 bd1*1/128-\midiVelocity 91 s1*19/160 sna1*1/128-\midiVelocity 75
+  s1*17/48 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*11/30
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*11/30 sna1*1/128-\midiVelocity 75 s1*11/96
+  sna1*1/128-\midiVelocity 81 s1*473/960 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*11/96
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81
+  s1*49/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*11/96
+  sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*73/640 sna1*1/128-\midiVelocity 81
+  s1*77/320 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*107/1920
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*89/240 sna1*1/128-\midiVelocity 81 s1*47/192
+  sna1*1/128-\midiVelocity 81 s1*11/96 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 81 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*77/320 sna1*1/128-\midiVelocity 75 s1*227/1920 sna1*1/128-\midiVelocity 81
+  s1*47/192 sna1*1/128-\midiVelocity 81 s1*19/160 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 81 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*77/320 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 81 s1*77/320
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*11/30 sna1*1/128-\midiVelocity 75 s1*47/192
   sna1*1/128-\midiVelocity 75 s1*227/1920 sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 81
   s1*19/160 sna1*1/128-\midiVelocity 75 s1*469/1920 sna1*1/128-\midiVelocity 75 s1*19/160
   sna1*1/128-\midiVelocity 81 s1*77/320 sna1*1/128-\midiVelocity 81 s1*469/1920 sna1*1/128-\midiVelocity 81
   s1*17/48 sna1*1/128-\midiVelocity 75 s1*77/320 sna1*1/128-\midiVelocity 75 s1*73/640
-  sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 91 s1*227/1920 sna1*1/128-\midiVelocity 75
-  s1*47/128 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*227/1920
-  sna1*1/128-\midiVelocity 81 s1*19/160 sna1*1/128-\midiVelocity 75 s1*227/1920 sna1*1/128-\midiVelocity 91
-  s1*413/960 sna1*1/128-\midiVelocity 46 s1*53/960 sna1*1/128-\midiVelocity 91 s1*47/192
-  sna1*1/128-\midiVelocity 46 s1*469/1920 sna1*1/128-\midiVelocity 91 s1*713/1920
-  sna1*1/128-\midiVelocity 46 s1*53/960 sna1*1/128-\midiVelocity 46 s1*53/960 sna1*1/128-\midiVelocity 91
-  s1*191/384 sna1*1/128-\midiVelocity 91 s1*469/960 sna1*1/128-\midiVelocity 91 s1*473/960
-  sna1*1/128-\midiVelocity 91 s1*947/1920 sna1*1/128-\midiVelocity 91 s1*191/384 sna1*1/128-\midiVelocity 91
-  s1*159/320 sna1*1/128-\midiVelocity 91 s1*449/960 sna1*1/128-\midiVelocity 91 s1*979/1920
-  sna1*1/128-\midiVelocity 91 s1*191/384 sna1*1/128-\midiVelocity 91 s1*97/192 sna1*1/128-\midiVelocity 91
-  s1*89/192 sna1*1/128-\midiVelocity 91 s1*191/384 sna1*1/128-\midiVelocity 91 s1*947/1920
-  sna1*1/128-\midiVelocity 91 s1*159/320 sna1*1/128-\midiVelocity 91 s1*147/320 sna1*1/128-\midiVelocity 85
-  s1*321/640 sna1*1/128-\midiVelocity 91 s1*159/320 sna1*1/128-\midiVelocity 91 s1*47/192
-  sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 81
-  s1*469/1920 sna1*1/128-\midiVelocity 89 s1*227/960 sna1*1/128-\midiVelocity 81 s1*47/192
-  sna1*1/128-\midiVelocity 89 s1*77/320 sna1*1/128-\midiVelocity 81 s1*49/960 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960
-  sna1*1/128-\midiVelocity 89 s1*47/192 sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 89
-  s1*239/960 sna1*1/128-\midiVelocity 81 s1*77/320 sna1*1/128-\midiVelocity 91 s1*151/640
-  sna1*1/128-\midiVelocity 84 s1*53/960 sna1*1/128-\midiVelocity 78 s1*107/1920 sna1*1/128-\midiVelocity 78
-  s1*53/960 sna1*1/128-\midiVelocity 78 s1*53/960 sna1*1/128-\midiVelocity 91 s1*77/320
-  sna1*1/128-\midiVelocity 84 s1*461/1920 sna1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 84
-  s1*47/192 sna1*1/128-\midiVelocity 91 s1*227/1920 sna1*1/128-\midiVelocity 78 s1*107/1920
-  sna1*1/128-\midiVelocity 78 s1*53/960 sna1*1/128-\midiVelocity 84 s1*227/1920 sna1*1/128-\midiVelocity 78
-  s1*53/960 sna1*1/128-\midiVelocity 78 s1*107/1920 sna1*1/128-\midiVelocity 91 s1*89/384
-  sna1*1/128-\midiVelocity 84 s1*47/192 sna1*1/128-\midiVelocity 89 s1*47/192 sna1*1/128-\midiVelocity 84
-  s1*47/192 sna1*1/128-\midiVelocity 89 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 81 s1*47/192 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*227/1920
+  sna1*1/128-\midiVelocity 75 s1*47/128 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75
+  s1*227/1920 sna1*1/128-\midiVelocity 81 s1*19/160 sna1*1/128-\midiVelocity 75 s1*227/1920
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*413/960 sna1*1/128-\midiVelocity 46 s1*53/960
+  bd1*1/128-\midiVelocity 91 s1*47/192 sna1*1/128-\midiVelocity 46 s1*469/1920
+  <sna-\midiVelocity 46 bd-\midiVelocity 91>1*1/128 s1*713/1920 sna1*1/128-\midiVelocity 46 s1*53/960
+  sna1*1/128-\midiVelocity 46 s1*53/960 <sna-\midiVelocity 46 bd-\midiVelocity 91>1*1/128 s1*191/384
+  <sna-\midiVelocity 46 bd-\midiVelocity 91>1*1/128 s1*469/960 bd1*1/128-\midiVelocity 91 s1*473/960
+  bd1*1/128-\midiVelocity 91 s1*947/1920 bd1*1/128-\midiVelocity 91 s1*191/384 bd1*1/128-\midiVelocity 91
+  s1*159/320 bd1*1/128-\midiVelocity 91 s1*449/960 bd1*1/128-\midiVelocity 91 s1*979/1920
+  bd1*1/128-\midiVelocity 91 s1*191/384 bd1*1/128-\midiVelocity 91 s1*97/192 bd1*1/128-\midiVelocity 91
+  s1*89/192 bd1*1/128-\midiVelocity 91 s1*191/384 bd1*1/128-\midiVelocity 91 s1*947/1920
+  bd1*1/128-\midiVelocity 91 s1*159/320 bd1*1/128-\midiVelocity 91 s1*147/320 bd1*1/128-\midiVelocity 85
+  s1*321/640 bd1*1/128-\midiVelocity 91 s1*159/320 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128
+  s1*47/192 sna1*1/128-\midiVelocity 81 s1*47/192 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128
+  s1*47/192 sna1*1/128-\midiVelocity 81 s1*469/1920 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128
+  s1*227/960 sna1*1/128-\midiVelocity 81 s1*47/192 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128
+  s1*77/320 sna1*1/128-\midiVelocity 81 s1*49/960 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960
+  <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*47/192 sna1*1/128-\midiVelocity 81 s1*47/192
+  <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*239/960 sna1*1/128-\midiVelocity 81 s1*77/320
+  <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*151/640 sna1*1/128-\midiVelocity 84 s1*53/960
+  sna1*1/128-\midiVelocity 78 s1*107/1920 sna1*1/128-\midiVelocity 78 s1*53/960 sna1*1/128-\midiVelocity 78
+  s1*53/960 <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*77/320 sna1*1/128-\midiVelocity 84
+  s1*461/1920 <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*47/192 sna1*1/128-\midiVelocity 84
+  s1*47/192 <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*227/1920 sna1*1/128-\midiVelocity 78
+  s1*107/1920 sna1*1/128-\midiVelocity 78 s1*53/960 sna1*1/128-\midiVelocity 84 s1*227/1920
+  sna1*1/128-\midiVelocity 78 s1*53/960 sna1*1/128-\midiVelocity 78 s1*107/1920
+  <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*89/384 sna1*1/128-\midiVelocity 84 s1*47/192
+  <sna-\midiVelocity 84 bd-\midiVelocity 89>1*1/128 s1*47/192 sna1*1/128-\midiVelocity 84 s1*47/192
+  <sna-\midiVelocity 84 bd-\midiVelocity 89>1*1/128 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*53/960
   sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*19/160 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 89 s1*77/320
-  sna1*1/128-\midiVelocity 84 s1*47/192 sna1*1/128-\midiVelocity 89 s1*461/1920 sna1*1/128-\midiVelocity 81
-  s1*77/320 sna1*1/128-\midiVelocity 89 s1*73/640 sna1*1/128-\midiVelocity 75 s1*107/1920
-  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*73/640 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 89 s1*469/1920
-  sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 89 s1*77/320 sna1*1/128-\midiVelocity 81
-  s1*77/320 sna1*1/128-\midiVelocity 89 s1*461/1920 sna1*1/128-\midiVelocity 81 s1*223/960
-  sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*107/1920
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 <sna-\midiVelocity 84 bd-\midiVelocity 89>1*1/128
+  s1*77/320 sna1*1/128-\midiVelocity 84 s1*47/192 <sna-\midiVelocity 84 bd-\midiVelocity 89>1*1/128
+  s1*461/1920 sna1*1/128-\midiVelocity 81 s1*77/320 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128
+  s1*73/640 sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 81 s1*73/640 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*107/1920 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*469/1920 sna1*1/128-\midiVelocity 81
+  s1*47/192 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*77/320 sna1*1/128-\midiVelocity 81
+  s1*77/320 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*461/1920 sna1*1/128-\midiVelocity 81
+  s1*223/960 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*107/1920
   sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*227/1920 sna1*1/128-\midiVelocity 75
   s1*17/1920 sna1*1/128-\midiVelocity 75 s1*3/320 sna1*1/128-\midiVelocity 75 s1*17/1920
   sna1*1/128-\midiVelocity 75 s1*17/1920 sna1*1/128-\midiVelocity 75 s1*3/320 sna1*1/128-\midiVelocity 75
-  s1*17/1920 sna1*1/128-\midiVelocity 75 s1*17/1920 sna1*1/128-\midiVelocity 89 s1*713/1920
-  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 89
-  s1*473/960 sna1*1/128-\midiVelocity 89 s1*107/1920 sna1*1/128-\midiVelocity 75 s1*53/960
-  sna1*1/128-\midiVelocity 75 s1*47/192 sna1*1/128-\midiVelocity 75 s1*227/1920 sna1*1/128-\midiVelocity 91
-  s1*227/1920 sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 75 s1*53/960
-  sna1*1/128-\midiVelocity 81 s1*73/640 sna1*1/128-\midiVelocity 78 s1*3/320 sna1*1/128-\midiVelocity 75
-  s1*17/1920 sna1*1/128-\midiVelocity 75 s1*17/1920 sna1*1/128-\midiVelocity 78 s1*17/1920
-  sna1*1/128-\midiVelocity 75 s1*3/320 sna1*1/128-\midiVelocity 78 s1*17/1920 sna1*1/128-\midiVelocity 75
-  s1*13/960 sna1*1/128-\midiVelocity 91 s1*89/240 sna1*1/128-\midiVelocity 78 s1*53/960
-  sna1*1/128-\midiVelocity 78 s1*53/960 sna1*1/128-\midiVelocity 91 s1*321/640 sna1*1/128-\midiVelocity 91
-  s1*73/640 sna1*1/128-\midiVelocity 78 s1*53/960 sna1*1/128-\midiVelocity 78 s1*107/1920
-  sna1*1/128-\midiVelocity 91 s1*679/1920 sna1*1/128-\midiVelocity 75 s1*107/1920
-  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 91
-  s1*89/240 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960
-  sna1*1/128-\midiVelocity 91 s1*947/1920 sna1*1/128-\midiVelocity 91 s1*53/960 sna1*1/128-\midiVelocity 75
+  s1*17/1920 sna1*1/128-\midiVelocity 75 s1*17/1920 <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128
+  s1*713/1920 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960
+  <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*473/960
+  <sna-\midiVelocity 81 bd-\midiVelocity 89>1*1/128 s1*107/1920 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*47/192 sna1*1/128-\midiVelocity 75 s1*227/1920
+  <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*107/1920
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81 s1*73/640 sna1*1/128-\midiVelocity 78
+  s1*3/320 sna1*1/128-\midiVelocity 75 s1*17/1920 sna1*1/128-\midiVelocity 75 s1*17/1920
+  sna1*1/128-\midiVelocity 78 s1*17/1920 sna1*1/128-\midiVelocity 75 s1*3/320 sna1*1/128-\midiVelocity 78
+  s1*17/1920 sna1*1/128-\midiVelocity 75 s1*13/960 <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128
+  s1*89/240 sna1*1/128-\midiVelocity 78 s1*53/960 sna1*1/128-\midiVelocity 78 s1*53/960
+  <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*321/640
+  <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*73/640 sna1*1/128-\midiVelocity 78 s1*53/960
+  sna1*1/128-\midiVelocity 78 s1*107/1920 <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*679/1920
+  sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 81
+  s1*47/192 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*89/240 sna1*1/128-\midiVelocity 75
+  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128
+  s1*947/1920 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*53/960 sna1*1/128-\midiVelocity 75
   s1*49/960 sna1*1/128-\midiVelocity 75 s1*47/192 sna1*1/128-\midiVelocity 75 s1*73/640
-  sna1*1/128-\midiVelocity 91 s1*461/960 sna1*1/128-\midiVelocity 91 s1*239/960 sna1*1/128-\midiVelocity 84
-  s1*227/960 sna1*1/128-\midiVelocity 91 s1*47/384 sna1*1/128-\midiVelocity 78 s1*107/1920
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*461/960
+  <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*239/960 sna1*1/128-\midiVelocity 84 s1*227/960
+  <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*47/384 sna1*1/128-\midiVelocity 78 s1*107/1920
   sna1*1/128-\midiVelocity 78 s1*53/960 sna1*1/128-\midiVelocity 84 s1*227/1920 sna1*1/128-\midiVelocity 78
-  s1*53/960 sna1*1/128-\midiVelocity 78 s1*107/1920 sna1*1/128-\midiVelocity 91 s1*227/1920
-  sna1*1/128-\midiVelocity 78 s1*47/192 sna1*1/128-\midiVelocity 78 s1*73/640 sna1*1/128-\midiVelocity 91
-  s1*457/960 sna1*1/128-\midiVelocity 91 s1*19/160 sna1*1/128-\midiVelocity 75 s1*53/960
-  sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 81 s1*47/192 sna1*1/128-\midiVelocity 91
-  s1*227/1920 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*107/1920
-  sna1*1/128-\midiVelocity 81 s1*469/1920 sna1*1/128-\midiVelocity 91 s1*19/160 sna1*1/128-\midiVelocity 75
-  s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 91 s1*19/160
-  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 91
-  s1*69/640
+  s1*53/960 sna1*1/128-\midiVelocity 78 s1*107/1920 <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128
+  s1*227/1920 sna1*1/128-\midiVelocity 78 s1*47/192 sna1*1/128-\midiVelocity 78 s1*73/640
+  <sna-\midiVelocity 84 bd-\midiVelocity 91>1*1/128 s1*457/960
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*19/160 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*49/960 sna1*1/128-\midiVelocity 81 s1*47/192
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*227/1920 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*107/1920 sna1*1/128-\midiVelocity 81 s1*469/1920
+  <sna-\midiVelocity 56 bd-\midiVelocity 91>1*1/128 s1*19/160 sna1*1/128-\midiVelocity 75 s1*53/960
+  sna1*1/128-\midiVelocity 75 s1*53/960 <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*19/160
+  sna1*1/128-\midiVelocity 75 s1*53/960 sna1*1/128-\midiVelocity 75 s1*53/960
+  <sna-\midiVelocity 81 bd-\midiVelocity 91>1*1/128 s1*69/640
 }
 
 \score {
   \new StaffGroup <<
-    \new Staff \with { instrumentName = "Trumpets" shortInstrumentName = "Tpt." } {
+    \new Staff \with { instrumentName = "3 Trumpets" shortInstrumentName = "Tpt." } {
       \scoreMeter \scoreKey \clef treble
       \tempo 4 = 101
       <<
@@ -1518,7 +1654,7 @@ snareDrumPlayback = \drummode {
       >>
       \bar "|."
     }
-    \new Staff \with { instrumentName = "French horns" shortInstrumentName = "Hn." } {
+    \new Staff \with { instrumentName = "4 French horns" shortInstrumentName = "Hn." } {
       \scoreMeter \scoreKey \clef treble
       <<
         \new Voice { \voiceOne \hornsOne }
@@ -1526,14 +1662,17 @@ snareDrumPlayback = \drummode {
         \new Voice { \voiceThree \hornsThree }
       >>
     }
-    \new Staff \with { instrumentName = "Trombones" shortInstrumentName = "Tbn." } {
+    \new Staff \with {
+      instrumentName = \markup \center-column { "3 Trombones" \small "(2 tenor, 1 bass)" }
+      shortInstrumentName = "Tbn."
+    } {
       \scoreMeter \scoreKey \clef bass
       <<
         \new Voice { \voiceOne \trombonesOne }
         \new Voice { \voiceTwo \trombonesTwo }
       >>
     }
-    \new Staff \with { instrumentName = "Tubas" shortInstrumentName = "Tba." } {
+    \new Staff \with { instrumentName = "Tuba" shortInstrumentName = "Tba." } {
       \scoreMeter \scoreKey \clef bass
       \tubas
     }
@@ -1563,6 +1702,17 @@ snareDrumPlayback = \drummode {
       \stemUp
       \snareDrum
     }
+    \new DrumStaff \with {
+      instrumentName = "Bass drum"
+      shortInstrumentName = "B. Dr."
+      drumStyleTable = #(alist->hash-table '((bassdrum default #f 0)))
+      \override StaffSymbol.line-count = #1
+      \override BarLine.bar-extent = #'(-1 . 1)
+    } {
+      \scoreMeter
+      \stemUp
+      \bassDrum
+    }
   >>
   \layout {
     indent = 28\mm
@@ -1580,7 +1730,7 @@ snareDrumPlayback = \drummode {
 \score {
   <<
     \new Staff \with {
-      instrumentName = "Trumpets"
+      instrumentName = "3 Trumpets"
       midiInstrument = "trumpet"
     } {
       \set Staff.midiExpression = #(/ 91 100)
@@ -1593,7 +1743,7 @@ snareDrumPlayback = \drummode {
       >>
     }
     \new Staff \with {
-      instrumentName = "French horns"
+      instrumentName = "4 French horns"
       midiInstrument = "french horn"
     } {
       \set Staff.midiExpression = #(/ 83 100)
@@ -1607,7 +1757,7 @@ snareDrumPlayback = \drummode {
       >>
     }
     \new Staff \with {
-      instrumentName = "Trombones"
+      instrumentName = "3 Trombones"
       midiInstrument = "trombone"
     } {
       \set Staff.midiExpression = #(/ 87 100)
@@ -1621,7 +1771,7 @@ snareDrumPlayback = \drummode {
       >>
     }
     \new Staff \with {
-      instrumentName = "Tubas"
+      instrumentName = "Tuba"
       midiInstrument = "tuba"
     } {
       \set Staff.midiExpression = #(/ 96 100)
@@ -1663,13 +1813,13 @@ snareDrumPlayback = \drummode {
       \piccolosPlayback
     }
     \new DrumStaff \with {
-      instrumentName = "Snare drum"
-      midiInstrument = "standard kit"
+      instrumentName = "Snare and bass drums"
+      midiInstrument = "orchestra kit"
     } {
       \set DrumStaff.midiExpression = #(/ 91 100)
       \set DrumStaff.midiReverbLevel = #(/ 28 127)
       \set DrumStaff.midiChorusLevel = #0
-      \snareDrumPlayback
+      \drumPlayback
     }
   >>
   \midi {
