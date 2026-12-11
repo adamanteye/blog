@@ -27,7 +27,7 @@ make -j$(nproc) MINIFY=y full
 ## Build PDF
 
 ```bash
-make build/2026/03/03-particles-griffiths-homework/index.pdf
+make build/2026/10/29-amd-mi100-cu/index.pdf
 ```
 
 Or

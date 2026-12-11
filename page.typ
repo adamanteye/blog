@@ -232,58 +232,111 @@
       })
     })
   } else {
-    set page(numbering: "1", paper: "a4", margin: (y: 1cm, x: 1cm))
+    let ink = rgb("#111")
+    let muted = rgb("#57575e")
+    let accent = rgb("#b91c1c")
+    let rule = 0.45pt + rgb("#ccc")
+    let code-fill = rgb("#f4f4f4")
+    let code-stroke = 0.38pt + rgb("#d7d7d7")
+
+    let serif = ("Libertinus Serif", "AR PL UKai TW MBE")
+    let math-font = "TeX Gyre Pagella Math"
+
+    let margin = 28mm
+    // Wide tables and terminal output may use half of each side margin.
+    let extra = margin / 2
+
+    let date = if source-path != none {
+      source-path.match(regex("^src/([0-9]{4}/[0-9]{2}/[0-9]{2})-"))
+    }
+
+    set document(title: title)
+    set document(author: author) if author != none
+    set text(font: serif, size: 10.75pt, fill: ink)
+    set page(
+      paper: "a4",
+      numbering: "1",
+      margin: (x: margin, top: 16mm, bottom: 18mm),
+      footer: context {
+        set text(size: 9pt, fill: muted)
+        [Adamanteye’s Blog #h(1fr) #counter(page).display("1")]
+      },
+    )
+    set par(leading: 0.62em, spacing: 0.94em, justify: false)
+    show heading: set block(above: 1em, below: 0.65em)
+    show math.equation: set text(font: math-font)
+    // Measure the whole equation so its number has room on the same line.
+    show math.equation.where(block: true): it => layout(size => {
+      let width = measure(it).width
+      set text(size: size.width / width * 1em) if width > size.width
+      it
+    })
+    show link: set text(fill: accent)
+    show link: it => underline(offset: 0.13em, stroke: 0.44pt, it)
+    show ref: set text(fill: accent)
+    show quote.where(block: true): set block(
+      stroke: (left: rule),
+      inset: (left: 0.8em),
+    )
+
+    set raw(theme: none)
+    show raw.where(block: false): it => box(
+      fill: code-fill,
+      stroke: code-stroke,
+      inset: (x: 1.8pt, y: 1.4pt),
+      radius: 1.5pt,
+      it,
+    )
+    show raw.where(block: true): it => layout(size => {
+      let width = measure(it).width
+      let inset = 6pt
+      let extend = if width + 2 * inset > size.width { extra } else { 0pt }
+      let available = size.width + 2 * (extend - inset)
+      // Allow wrapping after reaching the minimum readable code size.
+      set text(size: calc.max(0.72, available / width) * 1em) if width > available
+      pad(x: -extend, block(
+        width: 100%,
+        fill: code-fill,
+        stroke: code-stroke,
+        inset: inset,
+        radius: 2pt,
+        it,
+      ))
+    })
+
     set table(stroke: none)
-    show table: set text(size: 0.9em)
+    show table: it => layout(size => {
+      let normal = text(0.9em, it)
+      if measure(normal).width > size.width {
+        pad(x: -extra, text(0.81em, it))
+      } else {
+        normal
+      }
+    })
     set image(width: 90%)
     set grid(column-gutter: 1em, row-gutter: 1em)
-    set text(
-      font: (
-        "Libertinus Serif",
-        "AR PL UKai TW MBE",
-      ),
-      size: 10pt,
-    )
-    show math.equation: set text(font: "TeX Gyre Pagella Math")
+    show figure: set block(above: 0.65em, below: 0.7em)
+    show figure.caption: set text(size: 0.91em, fill: muted)
 
-    show link: set text(fill: cern-primary)
-    show ref: set text(fill: cern-primary)
-    show strong: set text(fill: cern-tertiary.darken(10%))
-
-    show quote: set block(
-      fill: cern-primary.lighten(92%),
-      stroke: cern-primary.lighten(55%),
-    )
-
-    show raw.where(block: false): set text(
-      fill: cern-primary.darken(25%),
-    )
-    show raw.where(block: true): set block(
-      fill: cern-neutral.lighten(88%),
-      stroke: cern-border,
-    )
-
-    show figure.caption: set text(
-      fill: cern-neutral.darken(20%),
-    )
-
-    set par(leading: 1em, spacing: 1.5em, justify: true)
-    show heading: set block(below: 1.5em)
-    set document(title: title)
-    if author != none {
-      set document(author: author)
-    }
-    align(center, text(1.4em)[
-      *#title*
-    ])
-    if author != none {
-      let author = if type(author) == array {
-        author.join(" ")
-      } else { author }
-      align(center)[#author]
-    }
-    [#desc]
-    line(length: 100%)
+    block(width: 100%, below: 1.05em, {
+      text(18pt, weight: "bold", title)
+      if author != none {
+        v(0.65em)
+        if type(author) == array { author.join(" ") } else { author }
+      }
+      v(0.65em)
+      [#link(canonical)[Web] / #source]
+      if date != none {
+        h(1fr)
+        text(font: "DejaVu Sans Mono", size: 9.5pt, fill: muted, date.captures.first())
+      }
+      if desc != none and desc != "" {
+        v(0.65em)
+        desc
+      }
+      v(0.8em)
+      line(length: 100%, stroke: rule)
+    })
     doc
   }
 }

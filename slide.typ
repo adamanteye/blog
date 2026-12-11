@@ -1,5 +1,5 @@
 #import "page.typ": *
-#import "@preview/touying:0.8.0": *
+#import "@preview/touying:0.8.1": *
 #import themes.dewdrop: *
 
 #let conf(

@@ -8,7 +8,7 @@ TYPST := typst c --root . --features html
 
 build/%/index.pdf: build/%/index.typ page.typ meta.typ
 	$(call log,TYP,$@)
-	$(Q)$(TYPST) $< $@ $(TYPST_SILENT)
+	$(Q)$(TYPST) --input src=src/$*/index.typ $< $@ $(TYPST_SILENT)
 
 build/%/main.pdf: build/%/main.typ slide.typ page.typ meta.typ
 	$(call log,TYP,$@)
